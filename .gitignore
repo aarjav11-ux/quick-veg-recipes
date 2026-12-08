@@ -1,0 +1,8 @@
+_engine/
+**/frames.jpg
+**/frames.json
+**/audit_*.jpg
+**/media_check.jpg
+**/video.json
+**/recipe.json
+.DS_Store

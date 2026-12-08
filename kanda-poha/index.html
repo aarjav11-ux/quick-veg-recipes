@@ -1,0 +1,1963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanda Poha (Onion Poha) — Step-by-Step Cooking Process</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍛</text></svg>" />
+  <style>
+    :root {
+      --bg: #faf6f0;
+      --bg-subtle: #f3ece1;
+      --surface: #ffffff;
+      --surface-warm: #fffcf7;
+      --ink: #1e1814;
+      --ink-muted: #665a50;
+      --ink-light: #8f8276;
+      --border: #e7ddd0;
+      --border-strong: #d5c5b0;
+
+      /* Culinary semantic palette */
+      --saffron: #d97706;
+      --saffron-soft: #fef3c7;
+      --saffron-dark: #92400e;
+      --flame: #c2410c;
+      --flame-soft: #ffedd5;
+      --flame-border: #fdba74;
+      --herb: #15803d;
+      --herb-soft: #dcfce7;
+      --herb-border: #86efac;
+      --parallel: #1d4ed8;
+      --parallel-soft: #eff6ff;
+      --parallel-border: #93c5fd;
+      --plum: #7e22ce;
+      --plum-soft: #f3e8ff;
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-sm: 0 1px 3px rgba(30, 24, 20, 0.06), 0 1px 2px rgba(30, 24, 20, 0.04);
+      --shadow-md: 0 8px 24px rgba(30, 24, 20, 0.07), 0 2px 6px rgba(30, 24, 20, 0.04);
+      --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sticky Top Navigation & Progress Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 246, 240, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: nowrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 700;
+      font-size: 0.87rem;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .brand-dot {
+      width: 25px;
+      height: 25px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, #f59e0b, #c2410c);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 0.86rem;
+      box-shadow: 0 2px 8px rgba(194, 65, 12, 0.28);
+    }
+    .nav-links {
+      display: flex;
+      gap: 2px;
+      flex-wrap: nowrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink-muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .nav-links a:hover {
+      background: var(--bg-subtle);
+      color: var(--ink);
+    }
+    .progress-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+    .progress-bar-track {
+      width: 60px;
+      height: 7px;
+      background: var(--bg-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--saffron), var(--herb));
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+    .btn-ghost {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .btn-ghost:hover {
+      border-color: var(--saffron);
+      color: var(--ink);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 20px 80px;
+    }
+
+    /* Hero Card */
+    .hero {
+      background: linear-gradient(135deg, #fffdf9 0%, #fef7e8 60%, #ffedd5 100%);
+      border: 1px solid #f0dec2;
+      border-radius: var(--radius-lg);
+      padding: 34px 36px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 32px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -60px;
+      top: -60px;
+      width: 240px;
+      height: 240px;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.16) 0%, rgba(245, 158, 11, 0) 70%);
+      pointer-events: none;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--saffron-dark);
+      background: rgba(254, 243, 199, 0.9);
+      border: 1px solid #fcd34d;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+    .hero-sub {
+      color: var(--ink-muted);
+      font-size: 1rem;
+      max-width: 780px;
+      margin-bottom: 22px;
+    }
+    .hero-sub a {
+      color: var(--flame);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px dashed var(--flame);
+    }
+    .hero-sub a:hover { border-bottom-style: solid; }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+    }
+    .stat-card {
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid rgba(213, 197, 176, 0.7);
+      border-radius: var(--radius-md);
+      padding: 12px 15px;
+    }
+    .stat-label {
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-light);
+      font-weight: 700;
+    }
+    .stat-val {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-top: 2px;
+    }
+
+    /* Section Headings */
+    .section {
+      margin-bottom: 42px;
+      scroll-margin-top: 74px;
+    }
+    .section-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .section-num {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--flame);
+      margin-bottom: 3px;
+    }
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+    .section-counter {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 700;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      border-radius: 999px;
+      color: var(--ink-muted);
+    }
+
+    /* Callout Notes */
+    .note-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 4px solid var(--saffron);
+      border-radius: var(--radius-sm);
+      padding: 13px 16px;
+      font-size: 0.89rem;
+      color: #5c3d0e;
+      margin-bottom: 18px;
+    }
+    .note-box strong { color: #78350f; }
+
+    /* Cards & Checklists */
+    .group-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .panel-title {
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .checklist {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 7px 9px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.14s ease;
+    }
+    .check-item:hover { background: var(--bg); }
+    .check-item input[type="checkbox"] {
+      margin-top: 3px;
+      width: 17px;
+      height: 17px;
+      accent-color: var(--herb);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .check-item.checked .item-name {
+      text-decoration: line-through;
+      color: var(--ink-light);
+    }
+    .item-body { flex: 1; min-width: 0; }
+    .item-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .item-name {
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+    .qty-badge {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--saffron-soft);
+      color: var(--saffron-dark);
+      padding: 2px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .item-detail {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+    .tag-visual {
+      display: inline-block;
+      font-size: 0.69rem;
+      font-weight: 700;
+      background: var(--herb-soft);
+      color: var(--herb);
+      border: 1px solid var(--herb-border);
+      padding: 1px 6px;
+      border-radius: 999px;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+    .tag-prep {
+      display: inline-block;
+      font-size: 0.69rem;
+      font-weight: 700;
+      background: var(--parallel-soft);
+      color: var(--parallel);
+      border: 1px solid var(--parallel-border);
+      padding: 1px 6px;
+      border-radius: 999px;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+
+    /* Pre-Prep Grid */
+    .preprep-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+    }
+    .preprep-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--herb);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .preprep-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .preprep-badge {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--herb-soft);
+      color: var(--herb);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .preprep-card h3 {
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+
+    /* Bird's-Eye Process Map */
+    .flow-overview {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 34px;
+      overflow-x: auto;
+    }
+    .flow-overview-title {
+      font-size: 0.85rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .legend {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .legend-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 3px;
+      display: inline-block;
+    }
+    .mini-pipeline {
+      display: flex;
+      align-items: stretch;
+      gap: 6px;
+      padding: 4px 0 6px;
+    }
+    .mini-node {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 3px;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1.5px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 8px 9px;
+      flex: 1 1 0;
+      min-width: 96px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .mini-node:hover {
+      transform: translateY(-2px);
+      border-color: var(--saffron);
+    }
+    .mini-node.stove { border-color: var(--flame-border); background: #fff7ed; }
+    .mini-node.prep { border-color: var(--herb-border); background: #f0fdf4; }
+    .mini-node.parallel-group {
+      border: 2px dashed var(--parallel);
+      background: var(--parallel-soft);
+      padding: 6px 7px;
+      gap: 5px;
+      flex: 1.35 1 0;
+      min-width: 126px;
+    }
+    .mini-lane {
+      background: #fff;
+      border-radius: 5px;
+      padding: 4px 6px;
+      font-size: 0.69rem;
+      font-weight: 700;
+      line-height: 1.25;
+      border-left: 3px solid var(--flame);
+    }
+    .mini-lane.counter { border-left-color: var(--parallel); }
+    .mini-node-tag {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      font-weight: 700;
+      color: var(--ink-light);
+    }
+    .mini-node-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+    .mini-arrow {
+      font-size: 0.95rem;
+      color: var(--ink-light);
+      font-weight: 700;
+      flex-shrink: 0;
+      align-self: center;
+    }
+    .file-warning {
+      display: none;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-left: 4px solid #dc2626;
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      font-size: 0.86rem;
+      color: #7f1d1d;
+      margin-bottom: 20px;
+    }
+    .file-warning code {
+      background: #fee2e2;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+    }
+
+    /* ======================================================
+       FLOWCHART / LINE DIAGRAM WITH PARALLEL LANES
+       ====================================================== */
+    .flowchart {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Phase Banner */
+    .phase-banner {
+      width: 100%;
+      max-width: 920px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 10px 0 0;
+      scroll-margin-top: 84px;
+    }
+    .phase-line {
+      flex: 1;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--border-strong), transparent);
+    }
+    .phase-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--ink);
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 7px 18px;
+      border-radius: 999px;
+      box-shadow: var(--shadow-sm);
+    }
+    .phase-pill span.phase-time {
+      font-family: var(--font-mono);
+      color: #fcd34d;
+      font-weight: 600;
+    }
+
+    /* Vertical Spine Connector */
+    .connector {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 34px;
+      justify-content: center;
+      position: relative;
+    }
+    .connector-line {
+      width: 3px;
+      height: 24px;
+      background: var(--border-strong);
+    }
+    .connector-arrow {
+      width: 0;
+      height: 0;
+      border-left: 7px solid transparent;
+      border-right: 7px solid transparent;
+      border-top: 9px solid var(--saffron);
+    }
+
+    /* Single Sequential Step Card */
+    .step-node {
+      width: 100%;
+      max-width: 920px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      scroll-margin-top: 88px;
+    }
+    .step-node:hover {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-md);
+    }
+    .step-node.done {
+      border-color: var(--herb-border);
+      background: #fbfefb;
+    }
+    .step-node-inner {
+      display: grid;
+      grid-template-columns: 1.15fr 0.95fr;
+      gap: 20px;
+      padding: 20px 22px;
+      align-items: center;
+    }
+    .step-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 9px;
+    }
+    .step-num {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 800;
+      background: var(--ink);
+      color: #fff;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .time-pill {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: var(--bg-subtle);
+      color: var(--ink-muted);
+      border: 1px solid var(--border);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .station-pill {
+      font-size: 0.73rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .station-prep { background: var(--herb-soft); color: var(--herb); }
+    .station-stove { background: var(--flame-soft); color: var(--flame); }
+    .station-pressure { background: var(--plum-soft); color: var(--plum); }
+    .station-serve { background: var(--saffron-soft); color: var(--saffron-dark); }
+    .station-counter { background: var(--parallel-soft); color: var(--parallel); }
+
+    .step-title {
+      font-size: 1.14rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 7px;
+      line-height: 1.3;
+    }
+    .step-desc {
+      font-size: 0.93rem;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+    }
+    .step-cue {
+      font-size: 0.83rem;
+      background: var(--bg);
+      border-left: 3px solid var(--saffron);
+      padding: 7px 11px;
+      border-radius: 0 7px 7px 0;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+    .step-cue strong { color: var(--saffron-dark); }
+    .step-caption-quote {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--ink-light);
+      margin-bottom: 10px;
+    }
+    .step-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .done-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .done-toggle input {
+      accent-color: var(--herb);
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+    .step-node.done .done-toggle {
+      background: var(--herb-soft);
+      border-color: var(--herb-border);
+      color: var(--herb);
+    }
+
+    /* Video Embed Box */
+    .video-box {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .video-frame-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #14110f;
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+    .video-frame-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .video-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.76rem;
+    }
+    .replay-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .replay-btn:hover {
+      background: var(--saffron-soft);
+      border-color: var(--saffron);
+      color: var(--saffron-dark);
+    }
+    .yt-ext {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #dc2626;
+      border: 1px solid #dc2626;
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 7px;
+      transition: all 0.14s ease;
+    }
+    .yt-ext:hover {
+      background: #b91c1c;
+      border-color: #b91c1c;
+    }
+
+    /* ======================================================
+       PARALLEL LANES FLOW BLOCK
+       ====================================================== */
+    .parallel-block {
+      width: 100%;
+      max-width: 1120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      scroll-margin-top: 86px;
+    }
+    .fork-svg, .merge-svg {
+      width: 100%;
+      max-width: 1120px;
+      height: 54px;
+      display: block;
+    }
+    .parallel-header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(90deg, #c2410c, #1d4ed8);
+      color: #fff;
+      font-size: 0.77rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 999px;
+      box-shadow: 0 3px 10px rgba(29, 78, 216, 0.2);
+      margin-bottom: -10px;
+      z-index: 2;
+      position: relative;
+    }
+    .parallel-lanes {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    .lane {
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      position: relative;
+    }
+    .lane-stove {
+      background: linear-gradient(180deg, #fff7ed 0%, #fffbf5 100%);
+      border: 2px solid var(--flame-border);
+    }
+    .lane-counter {
+      background: linear-gradient(180deg, #eff6ff 0%, #f8fbff 100%);
+      border: 2px solid var(--parallel-border);
+    }
+    .lane-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.79rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      padding-bottom: 10px;
+      border-bottom: 1.5px dashed rgba(0, 0, 0, 0.12);
+    }
+    .lane-stove .lane-title { color: var(--flame); }
+    .lane-counter .lane-title { color: var(--parallel); }
+    .lane-sync {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      opacity: 0.85;
+    }
+    .lane .step-node {
+      max-width: none;
+      border-width: 1.5px;
+    }
+    .lane .step-node-inner {
+      grid-template-columns: 1fr;
+      gap: 14px;
+      padding: 16px 18px;
+    }
+    .lane-connector {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: -6px 0;
+    }
+    .lane-connector-line {
+      width: 2.5px;
+      height: 16px;
+      background: var(--flame-border);
+    }
+    .lane-counter .lane-connector-line { background: var(--parallel-border); }
+    .lane-connector-arrow {
+      width: 0;
+      height: 0;
+      border-left: 6px solid transparent;
+      border-right: 6px solid transparent;
+      border-top: 8px solid var(--flame);
+    }
+    .lane-counter .lane-connector-arrow { border-top-color: var(--parallel); }
+
+    /* Footer */
+    .footer {
+      margin-top: 56px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--ink-light);
+      font-size: 0.84rem;
+    }
+    .footer a { color: var(--flame); text-decoration: none; font-weight: 600; }
+
+    /* Compact mode (hide videos until needed) */
+    body.compact-videos .video-box { display: none; }
+    body.compact-videos .step-node-inner { grid-template-columns: 1fr; }
+
+    /* Responsive */
+    @media (max-width: 1040px) {
+      .topbar-inner { flex-wrap: wrap; }
+      .mini-pipeline { min-width: 880px; }
+    }
+    @media (max-width: 860px) {
+      .step-node-inner { grid-template-columns: 1fr; }
+      .parallel-lanes { grid-template-columns: 1fr; }
+      .fork-svg, .merge-svg { display: none; }
+      .parallel-header-badge { margin-bottom: 12px; }
+      .hero { padding: 24px 20px; }
+    }
+
+    /* Visual upgrades: Hero photo, item thumbnails, animated step GIFs & Lightbox */
+    .hero-top {
+      display: grid;
+      grid-template-columns: 1.35fr 0.75fr;
+      gap: 24px;
+      align-items: center;
+      margin-bottom: 22px;
+    }
+    .hero-photo-wrap {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid rgba(255,255,255,0.9);
+      box-shadow: 0 10px 28px rgba(146, 64, 14, 0.16);
+      aspect-ratio: 16 / 10;
+      position: relative;
+      cursor: zoom-in;
+    }
+    .hero-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .hero-photo-cap {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: rgba(30, 24, 20, 0.78);
+      color: #fef3c7;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* Ingredient, Tool & Pre-Prep photo thumbnails */
+    .item-thumb {
+      width: 62px;
+      height: 62px;
+      border-radius: 10px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1.5px solid var(--border);
+      background: var(--bg-subtle);
+      box-shadow: 0 2px 6px rgba(30, 24, 20, 0.07);
+      cursor: zoom-in;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .item-thumb:hover {
+      transform: scale(1.06);
+      box-shadow: 0 5px 14px rgba(30, 24, 20, 0.14);
+    }
+    .check-item { align-items: center; }
+    .check-item input[type="checkbox"] { margin-top: 0; }
+    .check-item.checked .item-thumb { opacity: 0.55; filter: grayscale(35%); }
+
+    /* Step animated GIF + YouTube embed pairing */
+    .step-node-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding: 20px 22px;
+      align-items: stretch;
+    }
+    .step-media-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+    .lane .step-media-row {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .gif-box {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .gif-frame-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #14110f;
+      border: 1.5px solid var(--border-strong);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+      cursor: zoom-in;
+    }
+    .gif-frame-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .gif-badge {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(20, 17, 15, 0.80);
+      color: #fde68a;
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 3px 8px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      backdrop-filter: blur(4px);
+    }
+    .gif-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #22c55e;
+      display: inline-block;
+    }
+    .gif-caption {
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Compact mode hides iframes but keeps crisp GIF visuals unless toggled */
+    body.compact-videos .video-box { display: none; }
+    body.compact-videos .step-media-row { grid-template-columns: 1fr; max-width: 460px; }
+
+    /* Lightbox modal for zooming any photo/GIF */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(18, 14, 11, 0.88);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-card {
+      max-width: min(860px, 94vw);
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+    .lightbox-card img {
+      max-width: 100%;
+      max-height: 78vh;
+      border-radius: 14px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+      border: 2px solid rgba(255,255,255,0.2);
+    }
+    .lightbox-cap {
+      color: #fef3c7;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    @media (max-width: 860px) {
+      .hero-top { grid-template-columns: 1fr; }
+      .step-media-row { grid-template-columns: 1fr; }
+    }
+
+    /* Serving-size / People Scaler */
+    .serving-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid #e9c996;
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      box-shadow: 0 3px 12px rgba(194, 65, 12, 0.07);
+    }
+    .serving-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .serving-label {
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--saffron-dark);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .serving-pills {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .serv-btn {
+      border: 1.5px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .serv-btn:hover {
+      border-color: var(--saffron);
+      background: var(--saffron-soft);
+      color: var(--saffron-dark);
+    }
+    .serv-btn.active {
+      background: linear-gradient(135deg, #d97706, #c2410c);
+      border-color: #c2410c;
+      color: #fff;
+      box-shadow: 0 3px 10px rgba(194, 65, 12, 0.25);
+    }
+    .serv-btn .orig-dot {
+      font-size: 0.65rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      opacity: 0.85;
+      background: rgba(0,0,0,0.08);
+      padding: 1px 5px;
+      border-radius: 999px;
+    }
+    .serv-btn.active .orig-dot {
+      background: rgba(255,255,255,0.22);
+      color: #fff;
+    }
+    .serv-stepper {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--bg);
+      border: 1.5px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 2px 4px;
+    }
+    .serv-step-btn {
+      width: 26px;
+      height: 26px;
+      border: none;
+      border-radius: 50%;
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.95rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+    }
+    .serv-step-btn:hover { background: var(--saffron-soft); color: var(--saffron-dark); }
+    .serv-step-val {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 0 8px;
+      min-width: 78px;
+      text-align: center;
+      color: var(--ink);
+    }
+    .serving-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .scale-badge {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 800;
+      background: var(--herb-soft);
+      color: var(--herb);
+      border: 1px solid var(--herb-border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .scale-badge.scaled {
+      background: var(--flame-soft);
+      color: var(--flame);
+      border-color: var(--flame-border);
+    }
+    /* Compact topbar serving select */
+    .topbar-serv {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--saffron-soft);
+      border: 1px solid #fcd34d;
+      color: var(--saffron-dark);
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .topbar-serv select {
+      border: none;
+      background: transparent;
+      color: var(--saffron-dark);
+      font-family: var(--font-sans);
+      font-size: 0.79rem;
+      font-weight: 800;
+      cursor: pointer;
+      outline: none;
+    }
+    /* Highlight pulse on dynamically scaled values */
+    [data-qty], [data-range], [data-ml], [data-cooker-size] {
+      transition: background-color 0.35s ease, color 0.35s ease;
+      border-radius: 4px;
+    }
+    .qty-flash {
+      background-color: #fde68a !important;
+      color: #78350f !important;
+      padding: 0 3px;
+    }
+
+    /* 2-up side-by-side media row: Animated GIF on left + Embedded YouTube snippet on right */
+    .step-media-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      align-items: start;
+      max-width: none;
+    }
+    .lane .step-media-row {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .gif-actions-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 2px;
+    }
+    .yt-play-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #dc2626;
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.79rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(220, 38, 38, 0.22);
+      transition: background 0.14s ease, transform 0.14s ease;
+    }
+    .yt-play-btn:hover {
+      background: #b91c1c;
+      transform: translateY(-1px);
+    }
+    .zoom-pill-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.77rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .zoom-pill-btn:hover {
+      background: var(--saffron-soft);
+      border-color: var(--saffron);
+      color: var(--saffron-dark);
+    }
+    details.embed-drawer {
+      margin-top: 2px;
+      border: 1px dashed var(--border-strong);
+      border-radius: 10px;
+      padding: 6px 10px;
+      background: var(--bg);
+    }
+    details.embed-drawer summary {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    details.embed-drawer summary::-webkit-details-marker { display: none; }
+    details.embed-drawer[open] summary { margin-bottom: 8px; }
+    body.compact-videos .step-media-row { display: none; }
+    @media (max-width: 860px) { .step-media-row { grid-template-columns: 1fr; } }
+
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner">
+    <a class="brand" href="#top"><span class="brand-dot">🍛</span><span>Kanda Poha Process</span></a>
+    <nav class="nav-links" aria-label="Page sections"><a href="#ingredients">1. Ingredients</a><a href="#tools">2. Tools &amp; Utensils</a><a href="#pre-prep">3. Prep First</a><a href="#flow-diagram">4. Step-by-Step Flow</a></nav>
+    <div style="display:flex;align-items:center;gap:6px;flex-wrap:nowrap;">
+      <label class="topbar-serv" title="Adjust recipe proportions by number of people"><span>👥</span><select id="topbar-serv-select" aria-label="Number of people"><option value="1">1 person</option><option value="2" selected>2 people (1×)</option><option value="3">3 people</option><option value="4">4 people</option><option value="5">5 people</option><option value="6">6 people</option><option value="8">8 people</option><option value="10">10 people</option></select></label>
+      <div class="progress-pill" title="Completed cooking steps"><span id="step-progress-text">0 / 25 steps</span><div class="progress-bar-track"><div class="progress-bar-fill" id="step-progress-fill"></div></div></div>
+      <button class="btn-ghost" id="toggle-videos-btn" type="button">Hide Clips</button>
+      <button class="btn-ghost" id="reset-btn" type="button">Reset Checks</button>
+    </div></div></header>
+  <main class="container" id="top">
+    <div class="file-warning" id="file-warning"><strong>YouTube Embed Note:</strong> You opened this page via <code>file://</code>, so YouTube blocks embedded players (Error 153). Use the hosted copy, or the <em>YouTube ↗</em> button under each step. The GIF clips work everywhere.</div>
+    <p style="margin:4px 0 12px;font-size:0.85rem;"><a href="../">← All recipes</a></p>
+    <section class="hero"><div class="hero-top"><div>
+      <div class="hero-eyebrow">Simple Visual Cooking Guide · One Pan (Kadai) · Breakfast in 15 Minutes</div>
+      <h1>Kanda Poha (Onion Poha)</h1>
+      <p class="hero-sub" style="margin-bottom:0;">Soft, yellow flattened rice (poha) with onion, peanuts and lemon — every ingredient (saamagri), tool (bartan), prep step and cooking action from the video. Built from <a href="https://www.youtube.com/watch?v=VKvwWeVy8Nw" target="_blank" rel="noopener">Kabita&#x27;s Kitchen — Poha Recipe - How to make Kanda Poha (6:43)</a>. Simple English with Hindi words in brackets; every step shows a real moving clip from the video.</p>
+    </div><div class="hero-photo-wrap" data-zoom="media/hero_dish.jpg" data-caption="Finished Kanda Poha (Onion Poha) (video frame @ 6:33)"><img src="media/hero_dish.jpg" alt="Finished Kanda Poha (Onion Poha)" /><span class="hero-photo-cap">Real Frame · Finished Dish</span></div></div>
+    <div class="serving-bar" id="serving-bar" role="region" aria-label="Select number of people"><div class="serving-left"><span class="serving-label">👥 Cook For:</span><div class="serving-pills" id="serving-pills"><button type="button" class="serv-btn" data-people="1">1 Person</button><button type="button" class="serv-btn active" data-people="2">2 People <span class=orig-dot>Original</span></button><button type="button" class="serv-btn" data-people="3">3 People</button><button type="button" class="serv-btn" data-people="4">4 People</button><button type="button" class="serv-btn" data-people="5">5 People</button><button type="button" class="serv-btn" data-people="6">6 People</button></div>
+      <div class="serv-stepper" title="Custom number of people (1–20)"><button type="button" class="serv-step-btn" id="serv-minus" aria-label="Decrease people">−</button><span class="serv-step-val" id="serv-step-val">2 people</span><button type="button" class="serv-step-btn" id="serv-plus" aria-label="Increase people">+</button></div></div>
+      <div class="serving-meta"><span class="scale-badge" id="scale-badge">1× Original Recipe</span></div></div>
+    <div class="stats-grid"><div class="stat-card" style="border-color:#fcd34d; background:#fffdf5;"><div class="stat-label">Scaled Yield</div><div class="stat-val"><span id="stat-serves">2 people (1×)</span></div></div><div class="stat-card"><div class="stat-label">Ingredients</div><div class="stat-val">13 items</div></div><div class="stat-card"><div class="stat-label">Tools &amp; Utensils</div><div class="stat-val">9 items</div></div><div class="stat-card"><div class="stat-label">Process Flow</div><div class="stat-val">25 steps · 2 parallel</div></div><div class="stat-card"><div class="stat-label">Total Cook Time</div><div class="stat-val">~12–15 minutes</div></div><div class="stat-card"><div class="stat-label">Covered Cooking</div><div class="stat-val">2 × 1 min on low flame</div></div></div></section>
+
+    <section class="section" id="ingredients"><div class="section-header"><div><div class="section-num">Section 01 · Gather First (Saamagri Ikattha Karo)</div><h2 class="section-title">Ingredients Needed (Saamagri / सामग्री)</h2></div><div class="section-counter" id="ing-counter">0 / 13 gathered</div></div>
+      <div class="note-box"><strong>From the video:</strong> <code>2 cups</code> poha is about 100 g and serves 2 people. Sugar is listed as optional in the description but is never shown being added, so it is left out. Salt is added twice — a pinch is not needed in the oil; add <em>salt to taste</em> after mixing in the poha.</div><div class="group-grid"><div class="panel"><div class="panel-title">🍚 Poha &amp; Crunch (Poha aur Moongfali)</div><ul class="checklist" data-group="ing"><li><label class="check-item"><input type="checkbox" data-key="ing_poha" />
+<img class="item-thumb" src="media/ing_poha.jpg" alt="Thick Flattened Rice (Mota Poha / पोहा) (video frame @ 0:33)" loading="lazy" data-zoom="media/ing_poha.jpg" data-caption="Thick Flattened Rice (Mota Poha / पोहा) (video frame @ 0:33)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Thick Flattened Rice (Mota Poha / पोहा)</span><span class="qty-badge"><span data-qty="2" data-sing="cup" data-plur="cups">2 cups</span></span></div>
+<div class="item-detail">About 100 g. Use thick (mota) poha so it stays soft and does not turn mushy (caption at 0:33).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_peanuts" />
+<img class="item-thumb" src="media/ing_peanuts.jpg" alt="Raw Peanuts (Moongfali / मूंगफली) (video frame @ 0:39)" loading="lazy" data-zoom="media/ing_peanuts.jpg" data-caption="Raw Peanuts (Moongfali / मूंगफली) (video frame @ 0:39)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Raw Peanuts (Moongfali / मूंगफली)</span><span class="qty-badge"><span data-qty="0.5" data-sing="cup" data-plur="cups">½ cup</span></span></div>
+<div class="item-detail">About 50 g, roasted in the pan first (0:39).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_sev" />
+<img class="item-thumb" src="media/ing_sev.jpg" alt="Aloo Bhujia or Sev (Bhujia / सेव) (video frame @ 6:33)" loading="lazy" data-zoom="media/ing_sev.jpg" data-caption="Aloo Bhujia or Sev (Bhujia / सेव) (video frame @ 6:33)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Aloo Bhujia or Sev (Bhujia / सेव)</span><span class="qty-badge">for topping</span></div>
+<div class="item-detail">Optional crunchy topping at the end (1:21, 6:30).</div></div></label></li></ul></div><div class="panel"><div class="panel-title">🧅 Fresh Items (Taaza Saamagri)</div><ul class="checklist" data-group="ing"><li><label class="check-item"><input type="checkbox" data-key="ing_onion" />
+<img class="item-thumb" src="media/ing_onion.jpg" alt="Onion, chopped (Pyaaz / प्याज़) (video frame @ 0:45)" loading="lazy" data-zoom="media/ing_onion.jpg" data-caption="Onion, chopped (Pyaaz / प्याज़) (video frame @ 0:45)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Onion, chopped (Pyaaz / प्याज़)</span><span class="qty-badge"><span data-qty="2" data-sing="medium onion" data-plur="medium onions">2 medium onions</span></span></div>
+<div class="item-detail">Kanda poha means onion poha — this is the main flavour (0:45).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_chilli" />
+<img class="item-thumb" src="media/ing_chilli.jpg" alt="Green Chillies, slit (Hari Mirch / हरी मिर्च) (video frame @ 2:42)" loading="lazy" data-zoom="media/ing_chilli.jpg" data-caption="Green Chillies, slit (Hari Mirch / हरी मिर्च) (video frame @ 2:42)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Green Chillies, slit (Hari Mirch / हरी मिर्च)</span><span class="qty-badge"><span data-range="2,3" data-round="1" data-sep="–" data-sing="chilli" data-plur="chillies">2–3 chillies</span></span></div>
+<div class="item-detail">Slit lengthwise so they flavour the oil (0:45).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_curry" />
+<img class="item-thumb" src="media/ing_curry.jpg" alt="Curry Leaves (Kadi Patta / कड़ी पत्ता) (video frame @ 0:48)" loading="lazy" data-zoom="media/ing_curry.jpg" data-caption="Curry Leaves (Kadi Patta / कड़ी पत्ता) (video frame @ 0:48)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Curry Leaves (Kadi Patta / कड़ी पत्ता)</span><span class="qty-badge"><span data-range="15,17" data-round="1" data-sep="–" data-sing="leaf" data-plur="leaves">15–17 leaves</span></span></div>
+<div class="item-detail">Washed and dried (0:48).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_lemon" />
+<img class="item-thumb" src="media/ing_lemon.jpg" alt="Lemon Juice (Nimbu ka Ras / नींबू) (video frame @ 5:12)" loading="lazy" data-zoom="media/ing_lemon.jpg" data-caption="Lemon Juice (Nimbu ka Ras / नींबू) (video frame @ 5:12)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Lemon Juice (Nimbu ka Ras / नींबू)</span><span class="qty-badge"><span data-qty="2" data-sing="tbsp" data-plur="tbsp">2 tbsp</span></span></div>
+<div class="item-detail">About 1 lemon, squeezed at the end (5:12).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_coriander" />
+<img class="item-thumb" src="media/ing_coriander.jpg" alt="Coriander Leaves, chopped (Hara Dhaniya / धनिया) (video frame @ 5:30)" loading="lazy" data-zoom="media/ing_coriander.jpg" data-caption="Coriander Leaves, chopped (Hara Dhaniya / धनिया) (video frame @ 5:30)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Coriander Leaves, chopped (Hara Dhaniya / धनिया)</span><span class="qty-badge">a handful</span></div>
+<div class="item-detail">Mixed in at the end (5:30).</div></div></label></li></ul></div><div class="panel"><div class="panel-title">🔥 Oil &amp; Spices (Tel aur Masale)</div><ul class="checklist" data-group="ing"><li><label class="check-item"><input type="checkbox" data-key="ing_oil" />
+<img class="item-thumb" src="media/ing_oil.jpg" alt="Cooking Oil (Tel / तेल) (video frame @ 1:12)" loading="lazy" data-zoom="media/ing_oil.jpg" data-caption="Cooking Oil (Tel / तेल) (video frame @ 1:12)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Cooking Oil (Tel / तेल)</span><span class="qty-badge"><span data-range="3,4" data-round="1" data-sep="–" data-sing="tbsp" data-plur="tbsp">3–4 tbsp</span></span></div>
+<div class="item-detail">Caption at 1:12.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_cumin" />
+<img class="item-thumb" src="media/ing_cumin.jpg" alt="Cumin Seeds (Jeera / जीरा) (video frame @ 0:54)" loading="lazy" data-zoom="media/ing_cumin.jpg" data-caption="Cumin Seeds (Jeera / जीरा) (video frame @ 0:54)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Cumin Seeds (Jeera / जीरा)</span><span class="qty-badge"><span data-qty="0.5" data-sing="tsp" data-plur="tsp">½ tsp</span></span></div>
+<div class="item-detail">Caption at 0:54.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_mustard" />
+<img class="item-thumb" src="media/ing_mustard.jpg" alt="Mustard Seeds (Rai / राई) (video frame @ 0:57)" loading="lazy" data-zoom="media/ing_mustard.jpg" data-caption="Mustard Seeds (Rai / राई) (video frame @ 0:57)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Mustard Seeds (Rai / राई)</span><span class="qty-badge"><span data-qty="0.5" data-sing="tsp" data-plur="tsp">½ tsp</span></span></div>
+<div class="item-detail">Caption at 0:57.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_turmeric" />
+<img class="item-thumb" src="media/ing_turmeric.jpg" alt="Turmeric Powder (Haldi / हल्दी) (video frame @ 1:06)" loading="lazy" data-zoom="media/ing_turmeric.jpg" data-caption="Turmeric Powder (Haldi / हल्दी) (video frame @ 1:06)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Turmeric Powder (Haldi / हल्दी)</span><span class="qty-badge"><span data-qty="0.33" data-sing="tsp" data-plur="tsp">⅓ tsp</span></span></div>
+<div class="item-detail">Gives the yellow colour (1:06).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_salt" />
+<img class="item-thumb" src="media/ing_salt.jpg" alt="Salt (Namak / नमक) (video frame @ 1:09)" loading="lazy" data-zoom="media/ing_salt.jpg" data-caption="Salt (Namak / नमक) (video frame @ 1:09)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Salt (Namak / नमक)</span><span class="qty-badge">to taste</span></div>
+<div class="item-detail">Start with about ½ tsp and add more after tasting (1:09).</div></div></label></li></ul></div></div></section>
+
+    <section class="section" id="tools"><div class="section-header"><div><div class="section-num">Section 02 · Kitchen Setup (Bartan Nikal Lo)</div><h2 class="section-title">Tools &amp; Utensils (Bartan / बर्तन)</h2></div><div class="section-counter" id="tool-counter">0 / 9 ready</div></div>
+      <div class="group-grid"><div class="panel"><div class="panel-title">🍳 On the Stove (Chulhe Par)</div><ul class="checklist" data-group="tool"><li><label class="check-item"><input type="checkbox" data-key="tool_pan" />
+<img class="item-thumb" src="media/tool_pan.jpg" alt="Wide Non-stick Pan or Kadai (Kadhai / कढ़ाई) (video frame @ 1:57)" loading="lazy" data-zoom="media/tool_pan.jpg" data-caption="Wide Non-stick Pan or Kadai (Kadhai / कढ़ाई) (video frame @ 1:57)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Wide Non-stick Pan or Kadai (Kadhai / कढ़ाई)</span></div>
+<div class="item-detail">Wide pan so the poha mixes gently without breaking (1:57).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="tool_lid" />
+<img class="item-thumb" src="media/tool_lid.jpg" alt="Lid (Dhakkan / ढक्कन) (video frame @ 4:57)" loading="lazy" data-zoom="media/tool_lid.jpg" data-caption="Lid (Dhakkan / ढक्कन) (video frame @ 4:57)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Lid (Dhakkan / ढक्कन)</span></div>
+<div class="item-detail">To steam the poha for 1 minute, twice (4:57, 5:45).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="tool_spatula" />
+<img class="item-thumb" src="media/tool_spatula.jpg" alt="Wooden Spatula (Lakdi ka Chamach / करछी) (video frame @ 3:24)" loading="lazy" data-zoom="media/tool_spatula.jpg" data-caption="Wooden Spatula (Lakdi ka Chamach / करछी) (video frame @ 3:24)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Wooden Spatula (Lakdi ka Chamach / करछी)</span></div>
+<div class="item-detail">Mix gently so the poha does not break (3:24).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="tool_stove" />
+<img class="item-thumb" src="media/tool_stove.jpg" alt="Gas Stove (Gas Chulha / गैस चूल्हा) (video frame @ 6:00)" loading="lazy" data-zoom="media/tool_stove.jpg" data-caption="Gas Stove (Gas Chulha / गैस चूल्हा) (video frame @ 6:00)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Gas Stove (Gas Chulha / गैस चूल्हा)</span></div>
+<div class="item-detail">Low to medium flame throughout (6:00).</div></div></label></li></ul></div><div class="panel"><div class="panel-title">🥣 On the Counter (Counter Par)</div><ul class="checklist" data-group="tool"><li><label class="check-item"><input type="checkbox" data-key="tool_strainer" />
+<img class="item-thumb" src="media/tool_strainer.jpg" alt="Strainer / Colander (Channi / छलनी) (video frame @ 1:30)" loading="lazy" data-zoom="media/tool_strainer.jpg" data-caption="Strainer / Colander (Channi / छलनी) (video frame @ 1:30)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Strainer / Colander (Channi / छलनी)</span></div>
+<div class="item-detail">To wash and drain the poha (1:30).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="tool_jug" />
+<img class="item-thumb" src="media/tool_jug.jpg" alt="Jug of Water (Paani ka Jug / जग) (video frame @ 1:36)" loading="lazy" data-zoom="media/tool_jug.jpg" data-caption="Jug of Water (Paani ka Jug / जग) (video frame @ 1:36)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Jug of Water (Paani ka Jug / जग)</span></div>
+<div class="item-detail">Poured over the poha to wet it (1:36).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="tool_plate" />
+<img class="item-thumb" src="media/tool_plate.jpg" alt="Plate for Peanuts (Plate / थाली) (video frame @ 2:15)" loading="lazy" data-zoom="media/tool_plate.jpg" data-caption="Plate for Peanuts (Plate / थाली) (video frame @ 2:15)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Plate for Peanuts (Plate / थाली)</span></div>
+<div class="item-detail">Roasted peanuts are kept aside on it (2:15).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="tool_bowls" />
+<img class="item-thumb" src="media/tool_bowls.jpg" alt="Small Bowls (Chhoti Katoriyaan) (video frame @ 0:51)" loading="lazy" data-zoom="media/tool_bowls.jpg" data-caption="Small Bowls (Chhoti Katoriyaan) (video frame @ 0:51)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Small Bowls (Chhoti Katoriyaan)</span></div>
+<div class="item-detail">Keep every spice measured before you start (0:51).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="tool_serving" />
+<img class="item-thumb" src="media/tool_serving.jpg" alt="Serving Plate (Paroseni Plate) (video frame @ 6:24)" loading="lazy" data-zoom="media/tool_serving.jpg" data-caption="Serving Plate (Paroseni Plate) (video frame @ 6:24)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Serving Plate (Paroseni Plate)</span></div>
+<div class="item-detail">For serving (6:24).</div></div></label></li></ul></div></div></section>
+
+    <section class="section" id="pre-prep"><div class="section-header"><div><div class="section-num">Section 03 · Do Before Turning On Gas (Gas Jalane Se Pehle)</div><h2 class="section-title">Prep Before Cooking (Pehle se Taiyari / पहले से तैयारी)</h2></div><div class="section-counter" id="prep-counter">0 / 7 prepped</div></div>
+      <p style="color:var(--ink-muted); margin-bottom:16px; font-size:0.94rem;">The spices go in one after another within a minute (<code>2:24</code> → <code>2:41</code>), so finish all cutting (kaatna) and measuring (naapna) first.</p>
+      <div class="preprep-grid"><div class="preprep-card"><div class="preprep-head"><span class="preprep-badge">PREP A · CUTTING (KAATNA / काटना)</span></div><h3>Cut the Fresh Items (Kaatna)</h3><ul class="checklist" data-group="prep"><li><label class="check-item"><input type="checkbox" data-key="prep_onion" />
+<img class="item-thumb" src="media/prep_onion.jpg" alt="Chop 2 onion finely (Pyaaz barik kaato) (video frame @ 0:45)" loading="lazy" data-zoom="media/prep_onion.jpg" data-caption="Chop 2 onion finely (Pyaaz barik kaato) (video frame @ 0:45)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Chop <span data-qty="2" data-sing="onion" data-plur="onions">2 onions</span> finely (Pyaaz barik kaato)</span></div>
+<div class="item-detail">Small pieces cook quickly and evenly.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="prep_chilli" />
+<img class="item-thumb" src="media/prep_chilli.jpg" alt="Slit 2–3 green chillies lengthwise (Mirch beech se cheero) (video frame @ 2:42)" loading="lazy" data-zoom="media/prep_chilli.jpg" data-caption="Slit 2–3 green chillies lengthwise (Mirch beech se cheero) (video frame @ 2:42)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Slit <span data-range="2,3" data-round="1" data-sep="–" data-sing="green chilli" data-plur="green chillies">2–3 green chillies</span> lengthwise (Mirch beech se cheero)</span></div>
+<div class="item-detail">Keep the stem on so they are easy to pick out.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="prep_coriander" />
+<img class="item-thumb" src="media/prep_coriander.jpg" alt="Chop coriander leaves (Dhaniya kaato) (video frame @ 0:51)" loading="lazy" data-zoom="media/prep_coriander.jpg" data-caption="Chop coriander leaves (Dhaniya kaato) (video frame @ 0:51)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Chop coriander leaves (Dhaniya kaato)</span></div>
+<div class="item-detail">Keep in a small bowl (katori) for the end.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="prep_lemon" />
+<img class="item-thumb" src="media/prep_lemon.jpg" alt="Cut the lemon in half (Nimbu kaato) (video frame @ 0:45)" loading="lazy" data-zoom="media/prep_lemon.jpg" data-caption="Cut the lemon in half (Nimbu kaato) (video frame @ 0:45)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Cut the lemon in half (Nimbu kaato)</span></div>
+<div class="item-detail">Ready to squeeze <span data-qty="2" data-sing="tbsp" data-plur="tbsp">2 tbsp</span> juice at the end.</div></div></label></li></ul></div><div class="preprep-card"><div class="preprep-head"><span class="preprep-badge">PREP B · MEASURING (NAAPNA / नापना)</span></div><h3>Measure Spices into Bowls (Masale Naapo)</h3><ul class="checklist" data-group="prep"><li><label class="check-item"><input type="checkbox" data-key="prep_spices" />
+<img class="item-thumb" src="media/prep_spices.jpg" alt="Cumin + mustard ½ tsp each in one bowl (Jeera-Rai) (video frame @ 0:57)" loading="lazy" data-zoom="media/prep_spices.jpg" data-caption="Cumin + mustard ½ tsp each in one bowl (Jeera-Rai) (video frame @ 0:57)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Cumin + mustard <span data-qty="0.5" data-sing="tsp" data-plur="tsp">½ tsp</span> each in one bowl (Jeera-Rai)</span></div>
+<div class="item-detail">They go in together.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="prep_curry" />
+<img class="item-thumb" src="media/prep_curry.jpg" alt="Wash and dry 15–17 curry leaves (Kadi patta dho lo) (video frame @ 0:48)" loading="lazy" data-zoom="media/prep_curry.jpg" data-caption="Wash and dry 15–17 curry leaves (Kadi patta dho lo) (video frame @ 0:48)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Wash and dry <span data-range="15,17" data-round="1" data-sep="–" data-sing="curry leaf" data-plur="curry leaves">15–17 curry leaves</span> (Kadi patta dho lo)</span></div>
+<div class="item-detail">Wet leaves make hot oil splutter.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="prep_table" />
+<img class="item-thumb" src="media/prep_table.jpg" alt="Line everything up near the stove (Sab paas rakho) (video frame @ 0:51)" loading="lazy" data-zoom="media/prep_table.jpg" data-caption="Line everything up near the stove (Sab paas rakho) (video frame @ 0:51)" />
+<div class="item-body"><div class="item-top"><span class="item-name">Line everything up near the stove (Sab paas rakho)</span></div>
+<div class="item-detail">Poha, peanuts, onion, chillies, spices and oil, like at 0:51.</div></div></label></li></ul></div></div></section>
+
+    <section class="section" id="flow-diagram"><div class="section-header"><div><div class="section-num">Section 04 · Interactive Line / Flow Diagram</div><h2 class="section-title">Step-by-Step Cooking Process &amp; Parallel Lanes</h2></div><div class="section-counter">25 Steps · 1:24 → 6:39</div></div>
+      <div class="note-box" style="margin-bottom:22px;"><strong>Two ways to watch each step:</strong> the <strong>real moving clip (GIF)</strong> on the left plays instantly, and the YouTube snippet on the right plays exactly that part of the video. The red <strong>YouTube @ mm:ss ↗</strong> button opens that second on YouTube.</div>
+      <div class="flow-overview"><div class="flow-overview-title"><span>Process Flow Map (Click any stage to jump)</span><div class="legend"><span class="legend-item"><span class="legend-dot" style="background:var(--herb);"></span>Prep</span><span class="legend-item"><span class="legend-dot" style="background:var(--flame);"></span>Stove Lane</span><span class="legend-item"><span class="legend-dot" style="background:var(--parallel);"></span>Parallel Counter Lane</span></div></div>
+        <div class="mini-pipeline"><a class="mini-node prep" href="#block-1"><span class="mini-node-tag">PHASE 1 · 1:24</span><span class="mini-node-label">1–3. Wash &amp; Drain Poha</span></a><span class="mini-arrow">→</span><a class="mini-node parallel-group" href="#block-2"><span class="mini-node-tag" style="color:var(--parallel);">⚡ PARALLEL 1 · 1:55</span><div class="mini-lane">Roast <span data-qty="0.5" data-sing="cup" data-plur="cups">½ cup</span> peanuts</div><div class="mini-lane counter">Poha softens in strainer</div></a><span class="mini-arrow">→</span><a class="mini-node stove" href="#block-3"><span class="mini-node-tag">PHASE 3 · 2:18</span><span class="mini-node-label">7–10. Oil, Jeera-Rai, Chilli &amp; Curry Leaves</span></a><span class="mini-arrow">→</span><a class="mini-node stove" href="#block-4"><span class="mini-node-tag">PHASE 4 · 3:01</span><span class="mini-node-label">11–14. Onion, Haldi &amp; Peanuts</span></a><span class="mini-arrow">→</span><a class="mini-node stove" href="#block-5"><span class="mini-node-tag">PHASE 5 · 4:08</span><span class="mini-node-label">15–17. Poha + Salt, Mix Gently</span></a><span class="mini-arrow">→</span><a class="mini-node parallel-group" href="#block-6"><span class="mini-node-tag" style="color:var(--parallel);">⚡ PARALLEL 2 · 4:53</span><div class="mini-lane">Cover 1 min (Dhak do)</div><div class="mini-lane counter">Lemon &amp; dhaniya ready</div></a><span class="mini-arrow">→</span><a class="mini-node prep" href="#block-7"><span class="mini-node-tag">PHASE 7 · 5:11</span><span class="mini-node-label">20–25. Lemon, Dhaniya &amp; Serve</span></a></div></div>
+      <div class="flowchart"><div class="phase-banner" id="block-1"><div class="phase-line"></div><div class="phase-pill">Phase 1 · Wash the Poha (Poha Dhona) <span class="phase-time">1:24 – 1:55</span></div><div class="phase-line"></div></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="1" id="step-1"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 1</span><span class="time-pill">1:24 – 1:33</span><span class="station-pill station-prep">🥣 Sink / Counter</span></div>
+<h3 class="step-title">Put <span data-qty="2" data-sing="cup" data-plur="cups">2 cups</span> poha in a strainer (Channi mein daalo)</h3><p class="step-desc">Tip the dry poha from the bowl into a strainer (channi).</p><div class="step-caption-quote">On-screen: “Put the poha in a strainer”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="1" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_01.gif" data-caption="Put 2 cup poha in a strainer (Channi mein daalo) (1:24–1:33)">
+<img src="media/step_01.gif" alt="Put 2 cup poha in a strainer (Channi mein daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:24–1:33</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_01.gif" data-caption="Put 2 cup poha in a strainer (Channi mein daalo) (1:24–1:33)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=84&amp;end=93&amp;rel=0&amp;modestbranding=1" title="Step 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=84" target="_blank" rel="noopener">YouTube @ 1:24 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="2" id="step-2"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 2</span><span class="time-pill">1:34 – 1:46</span><span class="station-pill station-prep">🥣 Sink / Counter</span></div>
+<h3 class="step-title">Pour a jug of water over it (Paani daalo)</h3><p class="step-desc">Pour water over the poha and gently turn it with your hand so every flake gets wet. Do <strong>not</strong> soak it in a bowl — it will turn mushy.</p><div class="step-caption-quote">On-screen: “Pour a jug of water on it”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="2" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_02.gif" data-caption="Pour a jug of water over it (Paani daalo) (1:34–1:46)">
+<img src="media/step_02.gif" alt="Pour a jug of water over it (Paani daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:34–1:46</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_02.gif" data-caption="Pour a jug of water over it (Paani daalo) (1:34–1:46)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=94&amp;end=106&amp;rel=0&amp;modestbranding=1" title="Step 2" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=94" target="_blank" rel="noopener">YouTube @ 1:34 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="3" id="step-3"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 3</span><span class="time-pill">1:46 – 1:55</span><span class="station-pill station-prep">🥣 Sink / Counter</span></div>
+<h3 class="step-title">Tap the strainer to drain, then keep aside (Paani nikaalo)</h3><p class="step-desc">Tap the strainer on your palm so extra water drips out. Leave the poha in the strainer — it softens by itself while you cook.</p><div class="step-caption-quote">On-screen: “Tap the strainer to extract water from the poha”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="3" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_03.gif" data-caption="Tap the strainer to drain, then keep aside (Paani nikaalo) (1:46–1:55)">
+<img src="media/step_03.gif" alt="Tap the strainer to drain, then keep aside (Paani nikaalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:46–1:55</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_03.gif" data-caption="Tap the strainer to drain, then keep aside (Paani nikaalo) (1:46–1:55)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=106&amp;end=115&amp;rel=0&amp;modestbranding=1" title="Step 3" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=106" target="_blank" rel="noopener">YouTube @ 1:46 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="parallel-block" id="block-2"><div class="connector" style="height:22px;"><div class="connector-line" style="height:18px;"></div></div>
+<div class="parallel-header-badge">⚡ Happening Together 1 · Roast Peanuts While the Poha Softens (~2–3 min)</div>
+<svg class="fork-svg" viewBox="0 0 1000 54" preserveAspectRatio="none" aria-hidden="true"><path d="M500,0 L500,24 L245,24 L245,54" fill="none" stroke="#c2410c" stroke-width="3" /><path d="M500,0 L500,24 L755,24 L755,54" fill="none" stroke="#1d4ed8" stroke-width="3" /><polygon points="239,46 251,46 245,54" fill="#c2410c" /><polygon points="749,46 761,46 755,54" fill="#1d4ed8" /></svg>
+<div class="parallel-lanes"><div class="lane lane-stove"><div class="lane-title"><span>🔥 Lane A · Stove / Pan</span><span class="lane-sync">1:55 – 2:18</span></div><article class="step-node" data-step="4" id="step-4"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 4</span><span class="time-pill">1:55 – 2:00</span><span class="station-pill station-stove">🔥 Low-Medium Flame</span></div>
+<h3 class="step-title">Turn on the flame and heat the dry pan (Kadai garam karo)</h3><p class="step-desc">Put the empty pan on a low-medium flame.</p><div class="step-caption-quote">On-screen: “Turn on the flame and heat a pan”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="4" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_04.gif" data-caption="Turn on the flame and heat the dry pan (Kadai garam karo) (1:55–2:00)">
+<img src="media/step_04.gif" alt="Turn on the flame and heat the dry pan (Kadai garam karo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:55–2:00</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_04.gif" data-caption="Turn on the flame and heat the dry pan (Kadai garam karo) (1:55–2:00)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=115&amp;end=120&amp;rel=0&amp;modestbranding=1" title="Step 4" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=115" target="_blank" rel="noopener">YouTube @ 1:55 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="5" id="step-5"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 5</span><span class="time-pill">2:00 – 2:12</span><span class="station-pill station-stove">🔥 Low-Medium Flame</span></div>
+<h3 class="step-title">Dry-roast <span data-qty="0.5" data-sing="cup" data-plur="cups">½ cup</span> peanuts for 2–3 minutes (Moongfali bhuno)</h3><p class="step-desc">Add the peanuts to the dry pan (no oil) and keep stirring.</p><div class="step-cue"><strong>Done when:</strong> the skins get small dark spots and smell roasted.</div><div class="step-caption-quote">On-screen: “Roast the peanuts for 2–3 minutes on low-medium flame, keep stirring”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="5" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_05.gif" data-caption="Dry-roast ½ cup peanuts for 2–3 minutes (Moongfali bhuno) (2:00–2:12)">
+<img src="media/step_05.gif" alt="Dry-roast ½ cup peanuts for 2–3 minutes (Moongfali bhuno)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:00–2:12</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_05.gif" data-caption="Dry-roast ½ cup peanuts for 2–3 minutes (Moongfali bhuno) (2:00–2:12)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=120&amp;end=132&amp;rel=0&amp;modestbranding=1" title="Step 5" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=120" target="_blank" rel="noopener">YouTube @ 2:00 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="6" id="step-6"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 6</span><span class="time-pill">2:12 – 2:18</span><span class="station-pill station-stove">🔥 Pan Empty</span></div>
+<h3 class="step-title">Take the peanuts out onto a plate (Plate mein nikaalo)</h3><p class="step-desc">Move the roasted peanuts to a plate and keep aside.</p><div class="step-caption-quote">On-screen: “Take out the roasted peanuts in a plate and keep it aside”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="6" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_06.gif" data-caption="Take the peanuts out onto a plate (Plate mein nikaalo) (2:12–2:18)">
+<img src="media/step_06.gif" alt="Take the peanuts out onto a plate (Plate mein nikaalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:12–2:18</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_06.gif" data-caption="Take the peanuts out onto a plate (Plate mein nikaalo) (2:12–2:18)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=132&amp;end=138&amp;rel=0&amp;modestbranding=1" title="Step 6" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=132" target="_blank" rel="noopener">YouTube @ 2:12 ↗</a></div></div></div></div></article></div>
+<div class="lane lane-counter"><div class="lane-title"><span>🔪 Lane B · Counter (In Parallel)</span><span class="lane-sync">Concurrent</span></div><article class="step-node"><div class="step-node-inner"><div><div class="step-meta"><span class="step-num" style="background:var(--parallel);">PARALLEL B1</span><span class="station-pill station-counter">⏱️ While peanuts roast</span></div>
+<h3 class="step-title">Let the washed poha rest (Poha ko rehne do)</h3><p class="step-desc">The damp poha softens on its own. Press one flake — it should squash easily.</p></div></div></article><article class="step-node"><div class="step-node-inner"><div><div class="step-meta"><span class="step-num" style="background:var(--parallel);">PARALLEL B2</span><span class="station-pill station-counter">⏱️ Same time</span></div>
+<h3 class="step-title">Line up the spice bowls by the stove (Katoriyaan paas rakho)</h3><p class="step-desc">Oil, cumin-mustard bowl, chillies, curry leaves, onion and turmeric — the next steps move fast.</p></div></div></article></div></div>
+<svg class="merge-svg" viewBox="0 0 1000 54" preserveAspectRatio="none" aria-hidden="true"><path d="M245,0 L245,26 L500,26 L500,54" fill="none" stroke="#c2410c" stroke-width="3" /><path d="M755,0 L755,26 L500,26 L500,54" fill="none" stroke="#1d4ed8" stroke-width="3" /><polygon points="493,45 507,45 500,54" fill="#d97706" /></svg></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="phase-banner" id="block-3"><div class="phase-line"></div><div class="phase-pill">Phase 3 · Hot Oil Spice Mix (Tadka / तड़का) <span class="phase-time">2:18 – 3:00</span></div><div class="phase-line"></div></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="7" id="step-7"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 7</span><span class="time-pill">2:18 – 2:25</span><span class="station-pill station-stove">🔥 Medium Flame</span></div>
+<h3 class="step-title">Add <span data-range="3,4" data-round="1" data-sep="–" data-sing="tbsp" data-plur="tbsp">3–4 tbsp</span> oil to the same pan and heat it (Tel garam karo)</h3><p class="step-desc">Pour the oil into the same pan and let it get hot.</p><div class="step-caption-quote">On-screen: “Add oil in the same pan and let it heat”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="7" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_07.gif" data-caption="Add 3–4 tbsp oil to the same pan and heat it (Tel garam karo) (2:18–2:25)">
+<img src="media/step_07.gif" alt="Add 3–4 tbsp oil to the same pan and heat it (Tel garam karo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:18–2:25</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_07.gif" data-caption="Add 3–4 tbsp oil to the same pan and heat it (Tel garam karo) (2:18–2:25)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=138&amp;end=145&amp;rel=0&amp;modestbranding=1" title="Step 7" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=138" target="_blank" rel="noopener">YouTube @ 2:18 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="8" id="step-8"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 8</span><span class="time-pill">2:25 – 2:32</span><span class="station-pill station-stove">🔥 Medium Flame</span></div>
+<h3 class="step-title">Add cumin and mustard seeds (Jeera aur Rai daalo)</h3><p class="step-desc">Add <span data-qty="0.5" data-sing="tsp" data-plur="tsp">½ tsp</span> cumin and <span data-qty="0.5" data-sing="tsp" data-plur="tsp">½ tsp</span> mustard seeds. Let them crackle.</p><div class="step-caption-quote">On-screen: “Add cumin seeds and mustard seeds”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="8" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_08.gif" data-caption="Add cumin and mustard seeds (Jeera aur Rai daalo) (2:25–2:32)">
+<img src="media/step_08.gif" alt="Add cumin and mustard seeds (Jeera aur Rai daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:25–2:32</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_08.gif" data-caption="Add cumin and mustard seeds (Jeera aur Rai daalo) (2:25–2:32)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=145&amp;end=152&amp;rel=0&amp;modestbranding=1" title="Step 8" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=145" target="_blank" rel="noopener">YouTube @ 2:25 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="9" id="step-9"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 9</span><span class="time-pill">2:32 – 2:40</span><span class="station-pill station-stove">🔥 Medium Flame</span></div>
+<h3 class="step-title">Add green chillies and curry leaves (Mirch aur Kadi Patta daalo)</h3><p class="step-desc">Drop in the slit chillies and curry leaves — stand back, they splutter.</p><div class="step-caption-quote">On-screen: “Add green chilli and curry leaves”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="9" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_09.gif" data-caption="Add green chillies and curry leaves (Mirch aur Kadi Patta daalo) (2:32–2:40)">
+<img src="media/step_09.gif" alt="Add green chillies and curry leaves (Mirch aur Kadi Patta daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:32–2:40</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_09.gif" data-caption="Add green chillies and curry leaves (Mirch aur Kadi Patta daalo) (2:32–2:40)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=152&amp;end=160&amp;rel=0&amp;modestbranding=1" title="Step 9" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=152" target="_blank" rel="noopener">YouTube @ 2:32 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="10" id="step-10"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 10</span><span class="time-pill">2:40 – 3:00</span><span class="station-pill station-stove">🔥 Medium Flame</span></div>
+<h3 class="step-title">Fry for a few seconds (Kuch second bhuno)</h3><p class="step-desc">Stir until the chillies turn bright green and the leaves are crisp.</p><div class="step-caption-quote">On-screen: “Fry it for few seconds on medium flame”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="10" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_10.gif" data-caption="Fry for a few seconds (Kuch second bhuno) (2:40–3:00)">
+<img src="media/step_10.gif" alt="Fry for a few seconds (Kuch second bhuno)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:40–3:00</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_10.gif" data-caption="Fry for a few seconds (Kuch second bhuno) (2:40–3:00)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=160&amp;end=180&amp;rel=0&amp;modestbranding=1" title="Step 10" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=160" target="_blank" rel="noopener">YouTube @ 2:40 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="phase-banner" id="block-4"><div class="phase-line"></div><div class="phase-pill">Phase 4 · Onion, Turmeric &amp; Peanuts (Pyaaz, Haldi, Moongfali) <span class="phase-time">3:01 – 4:07</span></div><div class="phase-line"></div></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="11" id="step-11"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 11</span><span class="time-pill">3:01 – 3:08</span><span class="station-pill station-stove">🔥 Low-Medium Flame</span></div>
+<h3 class="step-title">Add the chopped onion (Pyaaz daalo)</h3><p class="step-desc">Add all the chopped onion.</p><div class="step-caption-quote">On-screen: “Add onion”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="11" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_11.gif" data-caption="Add the chopped onion (Pyaaz daalo) (3:01–3:08)">
+<img src="media/step_11.gif" alt="Add the chopped onion (Pyaaz daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 3:01–3:08</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_11.gif" data-caption="Add the chopped onion (Pyaaz daalo) (3:01–3:08)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=181&amp;end=188&amp;rel=0&amp;modestbranding=1" title="Step 11" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=181" target="_blank" rel="noopener">YouTube @ 3:01 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="12" id="step-12"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 12</span><span class="time-pill">3:08 – 3:30</span><span class="station-pill station-stove">🔥 Low-Medium Flame</span></div>
+<h3 class="step-title">Fry the onion 2–3 minutes until soft and light golden (Pyaaz bhuno)</h3><p class="step-desc">Keep stirring on low-medium flame until the onion is soft and light golden.</p><div class="step-caption-quote">On-screen: “Fry the onions on low-medium flame till it turns golden brown (approximately 2–3 minutes)”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="12" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_12.gif" data-caption="Fry the onion 2–3 minutes until soft and light golden (Pyaaz bhuno) (3:08–3:30)">
+<img src="media/step_12.gif" alt="Fry the onion 2–3 minutes until soft and light golden (Pyaaz bhuno)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 3:08–3:30</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_12.gif" data-caption="Fry the onion 2–3 minutes until soft and light golden (Pyaaz bhuno) (3:08–3:30)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=188&amp;end=210&amp;rel=0&amp;modestbranding=1" title="Step 12" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=188" target="_blank" rel="noopener">YouTube @ 3:08 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="13" id="step-13"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 13</span><span class="time-pill">3:31 – 3:48</span><span class="station-pill station-stove">🔥 Low Flame</span></div>
+<h3 class="step-title">Add <span data-qty="0.33" data-sing="tsp" data-plur="tsp">⅓ tsp</span> turmeric and mix for a few seconds (Haldi daalo)</h3><p class="step-desc">Sprinkle in turmeric and stir so it cooks in the oil and loses its raw smell.</p><div class="step-caption-quote">On-screen: “Add turmeric powder” / “Mix it and cook the turmeric powder for few seconds”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="13" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_13.gif" data-caption="Add ⅓ tsp turmeric and mix for a few seconds (Haldi daalo) (3:31–3:48)">
+<img src="media/step_13.gif" alt="Add ⅓ tsp turmeric and mix for a few seconds (Haldi daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 3:31–3:48</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_13.gif" data-caption="Add ⅓ tsp turmeric and mix for a few seconds (Haldi daalo) (3:31–3:48)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=211&amp;end=228&amp;rel=0&amp;modestbranding=1" title="Step 13" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=211" target="_blank" rel="noopener">YouTube @ 3:31 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="14" id="step-14"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 14</span><span class="time-pill">3:49 – 4:07</span><span class="station-pill station-stove">🔥 Low Flame</span></div>
+<h3 class="step-title">Add the roasted peanuts and mix (Moongfali milao)</h3><p class="step-desc">Tip the roasted peanuts back in and mix well.</p><div class="step-caption-quote">On-screen: “Add roasted peanuts and mix it”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="14" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_14.gif" data-caption="Add the roasted peanuts and mix (Moongfali milao) (3:49–4:07)">
+<img src="media/step_14.gif" alt="Add the roasted peanuts and mix (Moongfali milao)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 3:49–4:07</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_14.gif" data-caption="Add the roasted peanuts and mix (Moongfali milao) (3:49–4:07)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=229&amp;end=247&amp;rel=0&amp;modestbranding=1" title="Step 14" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=229" target="_blank" rel="noopener">YouTube @ 3:49 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="phase-banner" id="block-5"><div class="phase-line"></div><div class="phase-pill">Phase 5 · Add the Poha (Poha Daalo) <span class="phase-time">4:08 – 4:50</span></div><div class="phase-line"></div></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="15" id="step-15"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 15</span><span class="time-pill">4:08 – 4:17</span><span class="station-pill station-stove">🔥 Low Flame</span></div>
+<h3 class="step-title">Add the washed poha (Bheega poha daalo)</h3><p class="step-desc">Fluff the poha with your fingers and add it to the pan.</p><div class="step-caption-quote">On-screen: “Add washed poha”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="15" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_15.gif" data-caption="Add the washed poha (Bheega poha daalo) (4:08–4:17)">
+<img src="media/step_15.gif" alt="Add the washed poha (Bheega poha daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 4:08–4:17</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_15.gif" data-caption="Add the washed poha (Bheega poha daalo) (4:08–4:17)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=248&amp;end=257&amp;rel=0&amp;modestbranding=1" title="Step 15" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=248" target="_blank" rel="noopener">YouTube @ 4:08 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="16" id="step-16"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 16</span><span class="time-pill">4:17 – 4:31</span><span class="station-pill station-stove">🔥 Low Flame</span></div>
+<h3 class="step-title">Mix gently (Halke haath se milao)</h3><p class="step-desc">Fold from the bottom with the spatula so the yellow colour spreads without breaking the poha.</p><div class="step-caption-quote">On-screen: “Gently mix it”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="16" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_16.gif" data-caption="Mix gently (Halke haath se milao) (4:17–4:31)">
+<img src="media/step_16.gif" alt="Mix gently (Halke haath se milao)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 4:17–4:31</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_16.gif" data-caption="Mix gently (Halke haath se milao) (4:17–4:31)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=257&amp;end=271&amp;rel=0&amp;modestbranding=1" title="Step 16" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=257" target="_blank" rel="noopener">YouTube @ 4:17 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="17" id="step-17"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 17</span><span class="time-pill">4:31 – 4:50</span><span class="station-pill station-stove">🔥 Low Flame</span></div>
+<h3 class="step-title">Add salt to taste and mix (Namak daalo)</h3><p class="step-desc">Add about ½ tsp salt, mix, taste a little, and add more if needed.</p><div class="step-caption-quote">On-screen: “Add salt to taste, mix it”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="17" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_17.gif" data-caption="Add salt to taste and mix (Namak daalo) (4:31–4:50)">
+<img src="media/step_17.gif" alt="Add salt to taste and mix (Namak daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 4:31–4:50</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_17.gif" data-caption="Add salt to taste and mix (Namak daalo) (4:31–4:50)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=271&amp;end=290&amp;rel=0&amp;modestbranding=1" title="Step 17" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=271" target="_blank" rel="noopener">YouTube @ 4:31 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="parallel-block" id="block-6"><div class="connector" style="height:22px;"><div class="connector-line" style="height:18px;"></div></div>
+<div class="parallel-header-badge">⚡ Happening Together 2 · Steam 1 Minute While You Get the Lemon Ready</div>
+<svg class="fork-svg" viewBox="0 0 1000 54" preserveAspectRatio="none" aria-hidden="true"><path d="M500,0 L500,24 L245,24 L245,54" fill="none" stroke="#c2410c" stroke-width="3" /><path d="M500,0 L500,24 L755,24 L755,54" fill="none" stroke="#1d4ed8" stroke-width="3" /><polygon points="239,46 251,46 245,54" fill="#c2410c" /><polygon points="749,46 761,46 755,54" fill="#1d4ed8" /></svg>
+<div class="parallel-lanes"><div class="lane lane-stove"><div class="lane-title"><span>🔥 Lane A · Stove / Pan</span><span class="lane-sync">4:53 – 5:11</span></div><article class="step-node" data-step="18" id="step-18"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 18</span><span class="time-pill">4:53 – 5:01</span><span class="station-pill station-stove">🔥 Low Flame · Covered</span></div>
+<h3 class="step-title">Cover with a lid and cook 1 minute on low flame (Dhak kar pakao)</h3><p class="step-desc">The steam makes the poha soft and fluffy.</p><div class="step-caption-quote">On-screen: “Cover the pan and cook it for a minute on low flame”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="18" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_18.gif" data-caption="Cover with a lid and cook 1 minute on low flame (Dhak kar pakao) (4:53–5:01)">
+<img src="media/step_18.gif" alt="Cover with a lid and cook 1 minute on low flame (Dhak kar pakao)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 4:53–5:01</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_18.gif" data-caption="Cover with a lid and cook 1 minute on low flame (Dhak kar pakao) (4:53–5:01)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=293&amp;end=301&amp;rel=0&amp;modestbranding=1" title="Step 18" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=293" target="_blank" rel="noopener">YouTube @ 4:53 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="19" id="step-19"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 19</span><span class="time-pill">5:01 – 5:11</span><span class="station-pill station-stove">🔥 Low Flame</span></div>
+<h3 class="step-title">Open the lid and stir (Dhakkan hatao, chalao)</h3><p class="step-desc">Lift the lid and give it one gentle stir.</p><div class="step-caption-quote">On-screen: “Open the lid and stir it”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="19" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_19.gif" data-caption="Open the lid and stir (Dhakkan hatao, chalao) (5:01–5:11)">
+<img src="media/step_19.gif" alt="Open the lid and stir (Dhakkan hatao, chalao)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 5:01–5:11</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_19.gif" data-caption="Open the lid and stir (Dhakkan hatao, chalao) (5:01–5:11)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=301&amp;end=311&amp;rel=0&amp;modestbranding=1" title="Step 19" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=301" target="_blank" rel="noopener">YouTube @ 5:01 ↗</a></div></div></div></div></article></div>
+<div class="lane lane-counter"><div class="lane-title"><span>🔪 Lane B · Counter (In Parallel)</span><span class="lane-sync">Concurrent</span></div><article class="step-node"><div class="step-node-inner"><div><div class="step-meta"><span class="step-num" style="background:var(--parallel);">PARALLEL B1</span><span class="station-pill station-counter">⏱️ During the 1 minute</span></div>
+<h3 class="step-title">Keep the lemon half and chopped coriander next to the stove (Nimbu-dhaniya paas rakho)</h3><p class="step-desc">They go in straight after you open the lid.</p></div></div></article></div></div>
+<svg class="merge-svg" viewBox="0 0 1000 54" preserveAspectRatio="none" aria-hidden="true"><path d="M245,0 L245,26 L500,26 L500,54" fill="none" stroke="#c2410c" stroke-width="3" /><path d="M755,0 L755,26 L500,26 L500,54" fill="none" stroke="#1d4ed8" stroke-width="3" /><polygon points="493,45 507,45 500,54" fill="#d97706" /></svg></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="phase-banner" id="block-7"><div class="phase-line"></div><div class="phase-pill">Phase 7 · Finish &amp; Serve (Nimbu, Dhaniya, Paroso) <span class="phase-time">5:11 – 6:39</span></div><div class="phase-line"></div></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="20" id="step-20"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 20</span><span class="time-pill">5:11 – 5:22</span><span class="station-pill station-stove">🔥 Low Flame</span></div>
+<h3 class="step-title">Squeeze in <span data-qty="2" data-sing="tbsp" data-plur="tbsp">2 tbsp</span> lemon juice (Nimbu nichodo)</h3><p class="step-desc">Squeeze through your fingers so the seeds stay in your hand.</p><div class="step-caption-quote">On-screen: “Add lemon juice”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="20" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_20.gif" data-caption="Squeeze in 2 tbsp lemon juice (Nimbu nichodo) (5:11–5:22)">
+<img src="media/step_20.gif" alt="Squeeze in 2 tbsp lemon juice (Nimbu nichodo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 5:11–5:22</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_20.gif" data-caption="Squeeze in 2 tbsp lemon juice (Nimbu nichodo) (5:11–5:22)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=311&amp;end=322&amp;rel=0&amp;modestbranding=1" title="Step 20" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=311" target="_blank" rel="noopener">YouTube @ 5:11 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="21" id="step-21"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 21</span><span class="time-pill">5:22 – 5:28</span><span class="station-pill station-stove">🔥 Low Flame</span></div>
+<h3 class="step-title">Mix (Milao)</h3><p class="step-desc">Mix gently so the lemon spreads everywhere.</p><div class="step-caption-quote">On-screen: “Mix it”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="21" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_21.gif" data-caption="Mix (Milao) (5:22–5:28)">
+<img src="media/step_21.gif" alt="Mix (Milao)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 5:22–5:28</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_21.gif" data-caption="Mix (Milao) (5:22–5:28)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=322&amp;end=328&amp;rel=0&amp;modestbranding=1" title="Step 21" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=322" target="_blank" rel="noopener">YouTube @ 5:22 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="22" id="step-22"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 22</span><span class="time-pill">5:28 – 5:42</span><span class="station-pill station-stove">🔥 Low Flame</span></div>
+<h3 class="step-title">Add coriander leaves and mix (Dhaniya daalo)</h3><p class="step-desc">Add the chopped coriander and fold it in.</p><div class="step-caption-quote">On-screen: “Add coriander leaves and mix it”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="22" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_22.gif" data-caption="Add coriander leaves and mix (Dhaniya daalo) (5:28–5:42)">
+<img src="media/step_22.gif" alt="Add coriander leaves and mix (Dhaniya daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 5:28–5:42</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_22.gif" data-caption="Add coriander leaves and mix (Dhaniya daalo) (5:28–5:42)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=328&amp;end=342&amp;rel=0&amp;modestbranding=1" title="Step 22" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=328" target="_blank" rel="noopener">YouTube @ 5:28 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="23" id="step-23"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 23</span><span class="time-pill">5:43 – 6:01</span><span class="station-pill station-stove">🔥 Low Flame → Off</span></div>
+<h3 class="step-title">Cover again 1 minute on low flame, then turn off the gas (Phir 1 minute dhako)</h3><p class="step-desc">One more minute covered, then switch off the flame.</p><div class="step-caption-quote">On-screen: “Cover the pan and cook it for a minute on low flame”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="23" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_23.gif" data-caption="Cover again 1 minute on low flame, then turn off the gas (Phir 1 minute dhako) (5:43–6:01)">
+<img src="media/step_23.gif" alt="Cover again 1 minute on low flame, then turn off the gas (Phir 1 minute dhako)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 5:43–6:01</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_23.gif" data-caption="Cover again 1 minute on low flame, then turn off the gas (Phir 1 minute dhako) (5:43–6:01)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=343&amp;end=361&amp;rel=0&amp;modestbranding=1" title="Step 23" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=343" target="_blank" rel="noopener">YouTube @ 5:43 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="24" id="step-24"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 24</span><span class="time-pill">6:07 – 6:24</span><span class="station-pill station-prep">🥣 Serving</span></div>
+<h3 class="step-title">Take it out onto a serving plate (Plate mein nikaalo)</h3><p class="step-desc">Serve hot.</p><div class="step-caption-quote">On-screen: “Take it out in a serving plate”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="24" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_24.gif" data-caption="Take it out onto a serving plate (Plate mein nikaalo) (6:07–6:24)">
+<img src="media/step_24.gif" alt="Take it out onto a serving plate (Plate mein nikaalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 6:07–6:24</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_24.gif" data-caption="Take it out onto a serving plate (Plate mein nikaalo) (6:07–6:24)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=367&amp;end=384&amp;rel=0&amp;modestbranding=1" title="Step 24" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=367" target="_blank" rel="noopener">YouTube @ 6:07 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="25" id="step-25"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 25</span><span class="time-pill">6:25 – 6:39</span><span class="station-pill station-prep">🥣 Serving</span></div>
+<h3 class="step-title">Top with sev and a lemon slice (Upar se sev daalo)</h3><p class="step-desc">Serve as it is, or sprinkle aloo bhujia / sev and add a lemon slice.</p><div class="step-caption-quote">On-screen: “You may serve it as it is or garnish with aloo bhujiya/sev and lemon slices”</div>
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="25" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_25.gif" data-caption="Top with sev and a lemon slice (Upar se sev daalo) (6:25–6:39)">
+<img src="media/step_25.gif" alt="Top with sev and a lemon slice (Upar se sev daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 6:25–6:39</span></div>
+<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_25.gif" data-caption="Top with sev and a lemon slice (Upar se sev daalo) (6:25–6:39)">🔍 Zoom clip</button></div></div>
+<div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/VKvwWeVy8Nw?start=385&amp;end=399&amp;rel=0&amp;modestbranding=1" title="Step 25" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/VKvwWeVy8Nw?t=385" target="_blank" rel="noopener">YouTube @ 6:25 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div></div>
+    </section>
+    <footer class="footer">Built from frame-by-frame analysis of <a href="https://www.youtube.com/watch?v=VKvwWeVy8Nw" target="_blank" rel="noopener">Poha Recipe - How to make Kanda Poha — Kabita&#x27;s Kitchen</a>. Checkboxes save automatically in your browser.</footer>
+  </main>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Zoomed image preview"><div class="lightbox-card"><img id="lightbox-img" src="" alt="" /><div class="lightbox-cap" id="lightbox-cap"></div></div></div>
+  <script>
+    (function () {
+      if (location.protocol === 'file:') { const fw = document.getElementById('file-warning'); if (fw) fw.style.display = 'block'; }
+      const STORAGE_KEY = 'kanda-poha-VKvwWeVy8Nw-v1';
+
+      function loadState() {
+        try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); }
+        catch (_) { return {}; }
+      }
+      function saveState(state) {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+        catch (_) {}
+      }
+
+      const state = loadState();
+
+      // Update counters
+      function updateCounters() {
+        const groups = [
+          { name: 'ing', el: document.getElementById('ing-counter'), word: 'gathered' },
+          { name: 'tool', el: document.getElementById('tool-counter'), word: 'ready' },
+          { name: 'prep', el: document.getElementById('prep-counter'), word: 'prepped' }
+        ];
+        groups.forEach(g => {
+          const boxes = document.querySelectorAll(`ul[data-group="${g.name}"] input[type="checkbox"]`);
+          const checked = Array.from(boxes).filter(b => b.checked).length;
+          if (g.el) g.el.textContent = `${checked} / ${boxes.length} ${g.word}`;
+        });
+
+        const stepBoxes = document.querySelectorAll('input[data-step-check]');
+        const doneCount = Array.from(stepBoxes).filter(b => b.checked).length;
+        const total = stepBoxes.length;
+        document.getElementById('step-progress-text').textContent = `${doneCount} / ${total} steps`;
+        document.getElementById('step-progress-fill').style.width = `${total ? Math.round((doneCount / total) * 100) : 0}%`;
+      }
+
+      // Wire gather/prep checkboxes
+      document.querySelectorAll('input[data-key]').forEach(cb => {
+        const key = cb.dataset.key;
+        if (state[key]) {
+          cb.checked = true;
+          cb.closest('.check-item')?.classList.add('checked');
+        }
+        cb.addEventListener('change', () => {
+          state[key] = cb.checked;
+          cb.closest('.check-item')?.classList.toggle('checked', cb.checked);
+          saveState(state);
+          updateCounters();
+        });
+      });
+
+      // Wire step-done checkboxes
+      document.querySelectorAll('input[data-step-check]').forEach(cb => {
+        const key = 'step-' + cb.dataset.stepCheck;
+        const card = cb.closest('.step-node');
+        if (state[key]) {
+          cb.checked = true;
+          card?.classList.add('done');
+        }
+        cb.addEventListener('change', () => {
+          state[key] = cb.checked;
+          card?.classList.toggle('done', cb.checked);
+          saveState(state);
+          updateCounters();
+        });
+      });
+
+      // Wire replay buttons (reloads iframe cleanly to start timestamp)
+      document.querySelectorAll('.replay-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const box = btn.closest('.video-box');
+          const iframe = box?.querySelector('iframe');
+          if (!iframe) return;
+          const baseSrc = iframe.getAttribute('src');
+          // Toggle autoplay=1 on replay so clicking replay plays the snippet immediately
+          const url = new URL(baseSrc);
+          url.searchParams.set('autoplay', '1');
+          url.searchParams.set('_r', String(Date.now()));
+          iframe.setAttribute('src', url.toString());
+        });
+      });
+
+      // Toggle videos visibility
+      const toggleBtn = document.getElementById('toggle-videos-btn');
+      toggleBtn.addEventListener('click', () => {
+        const compact = document.body.classList.toggle('compact-videos');
+        toggleBtn.textContent = compact ? 'Show Clips' : 'Hide Clips';
+      });
+
+      // Reset all checks
+      document.getElementById('reset-btn').addEventListener('click', () => {
+        document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+          cb.checked = false;
+          cb.closest('.check-item')?.classList.remove('checked');
+          cb.closest('.step-node')?.classList.remove('done');
+        });
+        const keepPeople = state.people || BASE_PEOPLE; Object.keys(state).forEach(k => delete state[k]); state.people = keepPeople;
+        saveState(state);
+        updateCounters();
+      });
+
+      // Click-to-zoom Lightbox for every photo and animated GIF
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lightbox-img');
+      const lbCap = document.getElementById('lightbox-cap');
+      document.querySelectorAll('[data-zoom]').forEach(el => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          lbImg.src = el.dataset.zoom;
+          lbImg.alt = el.dataset.caption || '';
+          lbCap.textContent = el.dataset.caption || '';
+          lb.classList.add('open');
+        });
+      });
+      lb.addEventListener('click', () => lb.classList.remove('open'));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') lb.classList.remove('open');
+      });
+
+      // ============================================================
+      // SERVING-SIZE / PEOPLE PROPORTION SCALER (Base = 2 people)
+      // ============================================================
+      const BASE_PEOPLE = 2;
+      const MIN_PEOPLE = 1;
+      const MAX_PEOPLE = 20;
+
+      function fmtFraction(val) {
+        if (val <= 0) return '0';
+        const whole = Math.floor(val + 1e-6);
+        const rem = val - whole;
+        const fracs = [
+          [0, ''], [0.125, '⅛'], [0.25, '¼'], [1/3, '⅓'],
+          [0.5, '½'], [2/3, '⅔'], [0.75, '¾'], [1, '']
+        ];
+        let best = fracs[0], bestDiff = 99;
+        for (const f of fracs) {
+          const d = Math.abs(rem - f[0]);
+          if (d < bestDiff) { bestDiff = d; best = f; }
+        }
+        if (best[0] === 1) return String(whole + 1);
+        if (bestDiff > 0.09) return Number(val.toFixed(1)).toString();
+        if (whole === 0) return best[1] || '0';
+        return best[1] ? `${whole}${best[1]}` : String(whole);
+      }
+
+      function unitFor(val, sing, plur) {
+        if (!sing && !plur) return '';
+        return Math.abs(val - 1) < 1e-6 || val < 1 ? (sing || plur) : (plur || sing);
+      }
+
+      function applyServings(people, animate = true) {
+        people = Math.max(MIN_PEOPLE, Math.min(MAX_PEOPLE, Math.round(Number(people) || BASE_PEOPLE)));
+        const mult = people / BASE_PEOPLE;
+
+        document.querySelectorAll('[data-qty]').forEach(el => {
+          const base = parseFloat(el.dataset.qty);
+          const scaled = base * mult;
+          const numStr = fmtFraction(scaled);
+          const unit = unitFor(scaled, el.dataset.sing, el.dataset.plur);
+          el.textContent = unit ? `${numStr} ${unit}` : numStr;
+        });
+
+        document.querySelectorAll('[data-range]').forEach(el => {
+          const [lo, hi] = el.dataset.range.split(',').map(Number);
+          const roundInt = el.dataset.round === '1';
+          const sLo = roundInt ? Math.max(1, Math.round(lo * mult)) : lo * mult;
+          const sHi = roundInt ? Math.max(sLo, Math.round(hi * mult)) : hi * mult;
+          const sep = el.dataset.sep || '–';
+          const rangeStr = (sLo === sHi)
+            ? (roundInt ? String(sLo) : fmtFraction(sLo))
+            : `${roundInt ? sLo : fmtFraction(sLo)}${sep}${roundInt ? sHi : fmtFraction(sHi)}`;
+          const unit = unitFor(sHi, el.dataset.sing, el.dataset.plur);
+          el.textContent = unit ? `${rangeStr} ${unit}` : rangeStr;
+        });
+
+        document.querySelectorAll('[data-ml]').forEach(el => {
+          const ml = Math.round(parseFloat(el.dataset.ml) * mult);
+          el.textContent = ml >= 1000 ? `${Number((ml / 1000).toFixed(2))} L` : `${ml} ml`;
+        });
+
+        document.querySelectorAll('[data-cooker-size]').forEach(el => {
+          if (people <= 3) el.textContent = '3–5 L';
+          else if (people <= 6) el.textContent = '5–7 L';
+          else el.textContent = '7–10 L or 2 batches';
+        });
+
+        document.querySelectorAll('#serving-pills .serv-btn').forEach(btn => {
+          btn.classList.toggle('active', Number(btn.dataset.people) === people);
+        });
+        const stepVal = document.getElementById('serv-step-val');
+        if (stepVal) stepVal.textContent = people === 1 ? '1 person' : `${people} people`;
+
+        const topSel = document.getElementById('topbar-serv-select');
+        if (topSel) {
+          let opt = Array.from(topSel.options).find(o => Number(o.value) === people);
+          if (!opt) {
+            opt = new Option(`${people} people`, String(people));
+            topSel.add(opt);
+          }
+          topSel.value = String(people);
+        }
+
+        const multLabel = mult === 1 ? '1×' : `${Number(mult.toFixed(2))}×`;
+        const badge = document.getElementById('scale-badge');
+        if (badge) {
+          badge.classList.toggle('scaled', people !== BASE_PEOPLE);
+          if (people === BASE_PEOPLE) badge.textContent = '1× Original Recipe';
+          else if (people === 1) badge.textContent = '0.5× Halved for 1 person';
+          else badge.textContent = `${multLabel} Scaled for ${people} people`;
+        }
+        const statServes = document.getElementById('stat-serves');
+        if (statServes) {
+          statServes.textContent = `${people === 1 ? '1 person' : people + ' people'} (${multLabel})`;
+        }
+
+        if (animate) {
+          const nodes = document.querySelectorAll('[data-qty], [data-range], [data-ml], [data-cooker-size]');
+          nodes.forEach(n => n.classList.add('qty-flash'));
+          setTimeout(() => nodes.forEach(n => n.classList.remove('qty-flash')), 450);
+        }
+
+        state.people = people;
+        saveState(state);
+      }
+
+      document.querySelectorAll('#serving-pills .serv-btn').forEach(btn => {
+        btn.addEventListener('click', () => applyServings(Number(btn.dataset.people), true));
+      });
+      document.getElementById('serv-minus')?.addEventListener('click', () => {
+        applyServings((state.people || BASE_PEOPLE) - 1, true);
+      });
+      document.getElementById('serv-plus')?.addEventListener('click', () => {
+        applyServings((state.people || BASE_PEOPLE) + 1, true);
+      });
+      document.getElementById('topbar-serv-select')?.addEventListener('change', (e) => {
+        applyServings(Number(e.target.value), true);
+      });
+
+      applyServings(state.people || BASE_PEOPLE, false);
+      updateCounters();
+    })();
+
+  </script>
+</body>
+</html>
