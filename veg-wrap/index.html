@@ -1815,7 +1815,7 @@
         if (badge) {
           badge.classList.toggle('scaled', people !== BASE_PEOPLE);
           if (people === BASE_PEOPLE) badge.textContent = '1× Original Recipe';
-          else if (people === 1) badge.textContent = '0.5× Halved for 1 person';
+          else if (people === 1) badge.textContent = `${multLabel} Scaled for 1 person`;
           else badge.textContent = `${multLabel} Scaled for ${people} people`;
         }
         const statServes = document.getElementById('stat-serves');
