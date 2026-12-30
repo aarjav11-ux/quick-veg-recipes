@@ -1854,7 +1854,7 @@
 <!-- /loop -->
 <!-- nav -->
 <style>
-.step-nav { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; padding-top:14px; border-top:1px solid var(--border, #e7ddd0); grid-column:1 / -1; justify-content:space-between; }
+.step-nav { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; padding-bottom:12px; border-bottom:1px solid var(--border, #e7ddd0); grid-column:1 / -1; justify-content:space-between; }
 .step-nav .next { margin-left:auto; }
 .step-nav button { font:inherit; font-size:.88rem; font-weight:600; min-height:44px; padding:8px 14px; border-radius:999px; border:1px solid var(--saffron-dark, #92400e); background:#fff; color:var(--saffron-dark, #92400e); cursor:pointer; }
 .step-nav button:hover, .step-nav button.next { background:var(--saffron-dark, #92400e); color:#fff; }
@@ -1880,7 +1880,7 @@
       const b = document.createElement('button'); b.type = 'button'; b.className = cls; b.textContent = text; b.title = name(to); b.setAttribute('aria-label', say + name(to));
       b.addEventListener('click', () => go(to)); row.append(b);
     });
-    (c.querySelector('.step-node-inner') || c).append(row);
+    (c.querySelector('.step-node-inner') || c).prepend(row);
   });
 })();
 </script>
