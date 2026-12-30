@@ -1371,7 +1371,14 @@
     body.compact-videos .step-media-row { display: none; }
     @media (max-width: 860px) { .step-media-row { grid-template-columns: 1fr; } }
 
-  </style>
+  
+    /* no copied media: emoji tiles + YouTube clip only */
+    span.item-thumb { display:flex; align-items:center; justify-content:center; font-size:1.75rem; cursor:default; background:var(--saffron-soft); }
+    span.item-thumb:hover { transform:none; }
+    .hero-photo-wrap { cursor:default; }
+    .step-media-row, .lane .step-media-row { grid-template-columns:minmax(0,1fr); max-width:560px; }
+    .no-embed { background:var(--bg-subtle); border:1px solid var(--border); border-radius:12px; padding:14px; font-size:.9rem; }
+</style>
 </head>
 <body>
   <header class="topbar"><div class="topbar-inner">
@@ -1384,13 +1391,13 @@
       <button class="btn-ghost" id="reset-btn" type="button">Reset Checks</button>
     </div></div></header>
   <main class="container" id="top">
-    <div class="file-warning" id="file-warning"><strong>YouTube Embed Note:</strong> You opened this page via <code>file://</code>, so YouTube blocks embedded players (Error 153). Use the hosted copy, or the <em>YouTube ↗</em> button under each step. The GIF clips work everywhere.</div>
+    <div class="file-warning" id="file-warning"><strong>YouTube Embed Note:</strong> You opened this page via <code>file://</code>, so YouTube blocks embedded players (Error 153). Use the hosted copy, or the <em>YouTube ↗</em> button under each step.</div>
     <p style="margin:4px 0 12px;font-size:0.85rem;"><a href="../">← All recipes</a></p>
     <section class="hero"><div class="hero-top"><div>
       <div class="hero-eyebrow">Simple Visual Cooking Guide · One Saucepan + One Frying Pan · No Pressure Cooker</div>
       <h1>15-Minute Red Lentil Tadka Dal</h1>
       <p class="hero-sub" style="margin-bottom:0;">Video: <a href="https://www.youtube.com/watch?v=YzzedKg6Gr4" target="_blank" rel="noopener">Food with Chetna (8:06) ↗</a></p>
-    </div><div class="hero-photo-wrap" data-zoom="media/hero_dish.jpg" data-caption="Finished 15-Minute Red Lentil Tadka Dal (video frame @ 6:30)"><img src="media/hero_dish.jpg" alt="Finished 15-Minute Red Lentil Tadka Dal" /><span class="hero-photo-cap">Real Frame · Finished Dish</span></div></div>
+    </div><div class="hero-photo-wrap"><img src="media/hero.svg" alt="Drawing of 15-Minute Red Lentil Tadka Dal" /><span class="hero-photo-cap">Drawing, not a photo</span></div></div>
     <div class="serving-bar" id="serving-bar" role="region" aria-label="Select number of people"><div class="serving-left"><span class="serving-label">👥 Cook For:</span><div class="serving-pills" id="serving-pills"><button type="button" class="serv-btn" data-people="1">1 Person</button><button type="button" class="serv-btn" data-people="2">2 People</button><button type="button" class="serv-btn active" data-people="3">3 People <span class=orig-dot>Original</span></button><button type="button" class="serv-btn" data-people="4">4 People</button><button type="button" class="serv-btn" data-people="5">5 People</button><button type="button" class="serv-btn" data-people="6">6 People</button></div>
       <div class="serv-stepper" title="Custom number of people (1–20)"><button type="button" class="serv-step-btn" id="serv-minus" aria-label="Decrease people">−</button><span class="serv-step-val" id="serv-step-val">3 people</span><button type="button" class="serv-step-btn" id="serv-plus" aria-label="Increase people">+</button></div></div>
       <div class="serving-meta"><span class="scale-badge" id="scale-badge">1× Original Recipe</span></div></div>
@@ -1398,120 +1405,110 @@
 
     <section class="section" id="ingredients"><div class="section-header"><div><div class="section-num">Section 01 · Gather First (Saamagri Ikattha Karo)</div><h2 class="section-title">Ingredients Needed (Saamagri / सामग्री)</h2></div><div class="section-counter" id="ing-counter">0 / 12 gathered</div></div>
       <div class="note-box"><strong>Note:</strong> The video shows amounts but doesn't say exact cups. These are close estimates for about 3 people. Red lentils need no soaking.</div><div class="group-grid"><div class="panel"><div class="panel-title">🫘 Dal &amp; Water (Dal aur Paani)</div><ul class="checklist" data-group="ing"><li><label class="check-item"><input type="checkbox" data-key="ing_dal" />
-<img class="item-thumb" src="media/ing_dal.jpg" alt="Red Lentils (Masoor Dal / मसूर दाल) (video frame @ 0:50)" loading="lazy" data-zoom="media/ing_dal.jpg" data-caption="Red Lentils (Masoor Dal / मसूर दाल) (video frame @ 0:50)" />
+<span class="item-thumb" role="img" aria-label="Red Lentils (Masoor Dal / मसूर दाल)">🫘</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Red Lentils (Masoor Dal / मसूर दाल) <span class="tag-visual">Visual Only</span></span><span class="qty-badge"><span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span></span></div>
 <div class="item-detail">0:44.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_water" />
-<img class="item-thumb" src="media/ing_water.jpg" alt="Water (Paani / पानी) (video frame @ 1:24)" loading="lazy" data-zoom="media/ing_water.jpg" data-caption="Water (Paani / पानी) (video frame @ 1:24)" />
+<span class="item-thumb" role="img" aria-label="Water (Paani / पानी)">💧</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Water (Paani / पानी) <span class="tag-visual">Visual Only</span></span><span class="qty-badge"><span data-qty="3" data-sing="cup" data-plur="cups">3 cups</span> + <span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span> hot</span></div>
 <div class="item-detail">Cold to boil (1:20), boiling water at the end (5:52).</div></div></label></li></ul></div><div class="panel"><div class="panel-title">🧅 Tadka Vegetables (Tadke ki Sabzi)</div><ul class="checklist" data-group="ing"><li><label class="check-item"><input type="checkbox" data-key="ing_onion" />
-<img class="item-thumb" src="media/ing_onion.jpg" alt="Onions, chopped (Pyaaz / प्याज़) (video frame @ 2:16)" loading="lazy" data-zoom="media/ing_onion.jpg" data-caption="Onions, chopped (Pyaaz / प्याज़) (video frame @ 2:16)" />
+<span class="item-thumb" role="img" aria-label="Onions, chopped (Pyaaz / प्याज़)">🧅</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Onions, chopped (Pyaaz / प्याज़)</span><span class="qty-badge"><span data-qty="2" data-sing="onion" data-plur="onions">2 onions</span></span></div>
 <div class="item-detail">2:16.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_tomato" />
-<img class="item-thumb" src="media/ing_tomato.jpg" alt="Tomato, chopped (Tamatar / टमाटर) (video frame @ 3:20)" loading="lazy" data-zoom="media/ing_tomato.jpg" data-caption="Tomato, chopped (Tamatar / टमाटर) (video frame @ 3:20)" />
+<span class="item-thumb" role="img" aria-label="Tomato, chopped (Tamatar / टमाटर)">🍅</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Tomato, chopped (Tamatar / टमाटर)</span><span class="qty-badge"><span data-qty="1" data-sing="tomato" data-plur="tomatoes">1 tomato</span></span></div>
 <div class="item-detail">2:40.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_garlic" />
-<img class="item-thumb" src="media/ing_garlic.jpg" alt="Garlic Cloves (Lehsun / लहसुन) (video frame @ 3:28)" loading="lazy" data-zoom="media/ing_garlic.jpg" data-caption="Garlic Cloves (Lehsun / लहसुन) (video frame @ 3:28)" />
+<span class="item-thumb" role="img" aria-label="Garlic Cloves (Lehsun / लहसुन)">🧄</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Garlic Cloves (Lehsun / लहसुन)</span><span class="qty-badge"><span data-qty="4" data-sing="clove" data-plur="cloves">4 cloves</span></span></div>
 <div class="item-detail">3:20.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_chilli" />
-<img class="item-thumb" src="media/ing_chilli.jpg" alt="Green Chilli (Hari Mirch / हरी मिर्च) (video frame @ 3:56)" loading="lazy" data-zoom="media/ing_chilli.jpg" data-caption="Green Chilli (Hari Mirch / हरी मिर्च) (video frame @ 3:56)" />
+<span class="item-thumb" role="img" aria-label="Green Chilli (Hari Mirch / हरी मिर्च)">🌶️</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Green Chilli (Hari Mirch / हरी मिर्च)</span><span class="qty-badge"><span data-qty="1" data-sing="chilli" data-plur="chillies">1 chilli</span></span></div>
 <div class="item-detail">3:56.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_coriander" />
-<img class="item-thumb" src="media/ing_coriander.jpg" alt="Coriander Leaves (Hara Dhaniya / हरा धनिया) (video frame @ 5:16)" loading="lazy" data-zoom="media/ing_coriander.jpg" data-caption="Coriander Leaves (Hara Dhaniya / हरा धनिया) (video frame @ 5:16)" />
+<span class="item-thumb" role="img" aria-label="Coriander Leaves (Hara Dhaniya / हरा धनिया)">🌿</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Coriander Leaves (Hara Dhaniya / हरा धनिया)</span><span class="qty-badge">a handful</span></div>
 <div class="item-detail">5:16.</div></div></label></li></ul></div><div class="panel"><div class="panel-title">🔥 Oil &amp; Spices (Tel aur Masale)</div><ul class="checklist" data-group="ing"><li><label class="check-item"><input type="checkbox" data-key="ing_oil" />
-<img class="item-thumb" src="media/ing_oil.jpg" alt="Olive Oil or any Oil (Tel / तेल) (video frame @ 4:08)" loading="lazy" data-zoom="media/ing_oil.jpg" data-caption="Olive Oil or any Oil (Tel / तेल) (video frame @ 4:08)" />
+<span class="item-thumb" role="img" aria-label="Olive Oil or any Oil (Tel / तेल)">🫙</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Olive Oil or any Oil (Tel / तेल)</span><span class="qty-badge"><span data-qty="2" data-sing="tbsp" data-plur="tbsp">2 tbsp</span></span></div>
 <div class="item-detail">4:08.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_seeds" />
-<img class="item-thumb" src="media/ing_seeds.jpg" alt="Cumin + Mustard Seeds (Jeera + Rai) (video frame @ 4:20)" loading="lazy" data-zoom="media/ing_seeds.jpg" data-caption="Cumin + Mustard Seeds (Jeera + Rai) (video frame @ 4:20)" />
+<span class="item-thumb" role="img" aria-label="Cumin + Mustard Seeds (Jeera + Rai)">🫙</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Cumin + Mustard Seeds (Jeera + Rai)</span><span class="qty-badge"><span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span></span></div>
 <div class="item-detail">4:20.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_salt" />
-<img class="item-thumb" src="media/ing_salt.jpg" alt="Salt (Namak / नमक) (video frame @ 1:44)" loading="lazy" data-zoom="media/ing_salt.jpg" data-caption="Salt (Namak / नमक) (video frame @ 1:44)" />
+<span class="item-thumb" role="img" aria-label="Salt (Namak / नमक)">🧂</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Salt (Namak / नमक)</span><span class="qty-badge"><span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span></span></div>
 <div class="item-detail">1:44.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_turmeric" />
-<img class="item-thumb" src="media/ing_turmeric.jpg" alt="Turmeric (Haldi / हल्दी) (video frame @ 1:48)" loading="lazy" data-zoom="media/ing_turmeric.jpg" data-caption="Turmeric (Haldi / हल्दी) (video frame @ 1:48)" />
+<span class="item-thumb" role="img" aria-label="Turmeric (Haldi / हल्दी)">🫙</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Turmeric (Haldi / हल्दी)</span><span class="qty-badge"><span data-qty="0.5" data-sing="tsp" data-plur="tsp">½ tsp</span></span></div>
 <div class="item-detail">1:48.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="ing_chillipowder" />
-<img class="item-thumb" src="media/ing_chillipowder.jpg" alt="Red Chilli Powder (Laal Mirch / लाल मिर्च) (video frame @ 5:20)" loading="lazy" data-zoom="media/ing_chillipowder.jpg" data-caption="Red Chilli Powder (Laal Mirch / लाल मिर्च) (video frame @ 5:20)" />
+<span class="item-thumb" role="img" aria-label="Red Chilli Powder (Laal Mirch / लाल मिर्च)">🌶️</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Red Chilli Powder (Laal Mirch / लाल मिर्च)</span><span class="qty-badge"><span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span></span></div>
 <div class="item-detail">5:20.</div></div></label></li></ul></div></div></section>
 
     <section class="section" id="tools"><div class="section-header"><div><div class="section-num">Section 02 · Kitchen Setup (Bartan Nikal Lo)</div><h2 class="section-title">Tools &amp; Utensils (Bartan / बर्तन)</h2></div><div class="section-counter" id="tool-counter">0 / 5 ready</div></div>
       <div class="group-grid"><div class="panel"><div class="panel-title">♨️ On the Stove (Chulhe Par)</div><ul class="checklist" data-group="tool"><li><label class="check-item"><input type="checkbox" data-key="tool_saucepan" />
-<img class="item-thumb" src="media/tool_saucepan.jpg" alt="Saucepan with Lid (Patila + Dhakkan / पतीला) (video frame @ 2:12)" loading="lazy" data-zoom="media/tool_saucepan.jpg" data-caption="Saucepan with Lid (Patila + Dhakkan / पतीला) (video frame @ 2:12)" />
+<span class="item-thumb" role="img" aria-label="Saucepan with Lid (Patila + Dhakkan / पतीला)">🍲</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Saucepan with Lid (Patila + Dhakkan / पतीला)</span></div>
 <div class="item-detail">For the dal (2:12).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="tool_pan" />
-<img class="item-thumb" src="media/tool_pan.jpg" alt="Frying Pan (Kadhai / कड़ाही) (video frame @ 3:48)" loading="lazy" data-zoom="media/tool_pan.jpg" data-caption="Frying Pan (Kadhai / कड़ाही) (video frame @ 3:48)" />
+<span class="item-thumb" role="img" aria-label="Frying Pan (Kadhai / कड़ाही)">🍳</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Frying Pan (Kadhai / कड़ाही)</span></div>
 <div class="item-detail">For the tadka (3:48).</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="tool_spoon" />
-<img class="item-thumb" src="media/tool_spoon.jpg" alt="Wooden Spoon (Lakdi ki Karchi) (video frame @ 2:04)" loading="lazy" data-zoom="media/tool_spoon.jpg" data-caption="Wooden Spoon (Lakdi ki Karchi) (video frame @ 2:04)" />
+<span class="item-thumb" role="img" aria-label="Wooden Spoon (Lakdi ki Karchi)">🥄</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Wooden Spoon (Lakdi ki Karchi)</span></div>
 <div class="item-detail">2:04.</div></div></label></li></ul></div><div class="panel"><div class="panel-title">🔪 On the Counter (Counter Par)</div><ul class="checklist" data-group="tool"><li><label class="check-item"><input type="checkbox" data-key="tool_board" />
-<img class="item-thumb" src="media/tool_board.jpg" alt="Knife + Chopping Board (Chaaku + Chopping Board) (video frame @ 2:32)" loading="lazy" data-zoom="media/tool_board.jpg" data-caption="Knife + Chopping Board (Chaaku + Chopping Board) (video frame @ 2:32)" />
+<span class="item-thumb" role="img" aria-label="Knife + Chopping Board (Chaaku + Chopping Board)">🔪</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Knife + Chopping Board (Chaaku + Chopping Board)</span></div>
 <div class="item-detail">2:32.</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="tool_jug" />
-<img class="item-thumb" src="media/tool_jug.jpg" alt="Measuring Jug (Paani ka Jug) (video frame @ 1:20)" loading="lazy" data-zoom="media/tool_jug.jpg" data-caption="Measuring Jug (Paani ka Jug) (video frame @ 1:20)" />
+<span class="item-thumb" role="img" aria-label="Measuring Jug (Paani ka Jug)">💧</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Measuring Jug (Paani ka Jug)</span></div>
 <div class="item-detail">1:20.</div></div></label></li></ul></div></div></section>
 
     <section class="section" id="pre-prep"><div class="section-header"><div><div class="section-num">Section 03 · Do Before Turning On Gas (Gas Jalane Se Pehle)</div><h2 class="section-title">Prep Before Cooking (Pehle se Taiyari / पहले से तैयारी)</h2></div><div class="section-counter" id="prep-counter">0 / 4 prepped</div></div>
       <p style="color:var(--ink-muted); margin-bottom:16px; font-size:0.94rem;">Wash the dal and put it on to boil first. Chop the onions, tomato and garlic while it cooks.</p>
       <div class="preprep-grid"><div class="preprep-card"><div class="preprep-head"><span class="preprep-badge">PREP A · WASHING (DHONA / धोना)</span></div><h3>Wash the Dal (Dal Dho lo)</h3><ul class="checklist" data-group="prep"><li><label class="check-item"><input type="checkbox" data-key="prep_dal" />
-<img class="item-thumb" src="media/prep_dal.jpg" alt="Wash 1 cup red lentils 2–3 times (Dal dho lo) (video frame @ 1:10)" loading="lazy" data-zoom="media/prep_dal.jpg" data-caption="Wash 1 cup red lentils 2–3 times (Dal dho lo) (video frame @ 1:10)" />
+<span class="item-thumb" role="img" aria-label="Wash 1 cup red lentils 2–3 times (Dal dho lo)">🫘</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Wash <span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span> red lentils 2–3 times (Dal dho lo)</span></div>
 <div class="item-detail">Until the water is mostly clear.</div></div></label></li></ul></div><div class="preprep-card"><div class="preprep-head"><span class="preprep-badge">PREP B · CUTTING (KAATNA / काटना) — while dal boils</span></div><h3>Chop the Tadka Vegetables (Sabzi Kaato)</h3><ul class="checklist" data-group="prep"><li><label class="check-item"><input type="checkbox" data-key="prep_onion" />
-<img class="item-thumb" src="media/prep_onion.jpg" alt="Finely chop 2 onion (Pyaaz kaato) (video frame @ 2:32)" loading="lazy" data-zoom="media/prep_onion.jpg" data-caption="Finely chop 2 onion (Pyaaz kaato) (video frame @ 2:32)" />
+<span class="item-thumb" role="img" aria-label="Finely chop 2 onion (Pyaaz kaato)">🧅</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Finely chop <span data-qty="2" data-sing="onion" data-plur="onions">2 onions</span> (Pyaaz kaato)</span></div>
 <div class="item-detail"></div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="prep_garlic" />
-<img class="item-thumb" src="media/prep_garlic.jpg" alt="Chop 4 clove garlic and the tomato (Lehsun, tamatar kaato) (video frame @ 3:36)" loading="lazy" data-zoom="media/prep_garlic.jpg" data-caption="Chop 4 clove garlic and the tomato (Lehsun, tamatar kaato) (video frame @ 3:36)" />
+<span class="item-thumb" role="img" aria-label="Chop 4 clove garlic and the tomato (Lehsun, tamatar kaato)">🧄</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Chop <span data-qty="4" data-sing="clove" data-plur="cloves">4 cloves</span> garlic and the tomato (Lehsun, tamatar kaato)</span></div>
 <div class="item-detail"></div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="prep_coriander" />
-<img class="item-thumb" src="media/prep_coriander.jpg" alt="Chop coriander leaves (Dhaniya kaato) (video frame @ 5:16)" loading="lazy" data-zoom="media/prep_coriander.jpg" data-caption="Chop coriander leaves (Dhaniya kaato) (video frame @ 5:16)" />
+<span class="item-thumb" role="img" aria-label="Chop coriander leaves (Dhaniya kaato)">🌿</span>
 <div class="item-body"><div class="item-top"><span class="item-name">Chop coriander leaves (Dhaniya kaato)</span></div>
 <div class="item-detail"></div></div></label></li></ul></div></div></section>
 
     <section class="section" id="flow-diagram"><div class="section-header"><div><div class="section-num">Section 04 · Interactive Line / Flow Diagram</div><h2 class="section-title">Step-by-Step Cooking Process &amp; Parallel Lanes</h2></div><div class="section-counter">14 Steps · 0:44 → 6:40</div></div>
-      <div class="note-box" style="margin-bottom:22px;"><strong>Two ways to watch each step:</strong> the <strong>real moving clip (GIF)</strong> on the left plays instantly, and the YouTube snippet on the right plays exactly that part of the video. The red <strong>YouTube @ mm:ss ↗</strong> button opens that second on YouTube.</div>
+      <div class="note-box" style="margin-bottom:22px;"><strong>Watch each step:</strong> Play the YouTube clip under a step to see exactly that part of the video. The red <strong>YouTube @ mm:ss ↗</strong> button opens that second on YouTube.</div>
       <div class="flow-overview"><div class="flow-overview-title"><span>Process Flow Map (Click any stage to jump)</span><div class="legend"><span class="legend-item"><span class="legend-dot" style="background:var(--herb);"></span>Prep</span><span class="legend-item"><span class="legend-dot" style="background:var(--flame);"></span>Stove Lane</span><span class="legend-item"><span class="legend-dot" style="background:var(--parallel);"></span>Parallel Counter Lane</span></div></div>
         <div class="mini-pipeline"><a class="mini-node stove" href="#block-1"><span class="mini-node-tag">PHASE 1 · 0:44</span><span class="mini-node-label">1–5. Wash + Water + Salt + Haldi</span></a><span class="mini-arrow">→</span><a class="mini-node parallel-group" href="#block-2"><span class="mini-node-tag" style="color:var(--parallel);">⚡ PARALLEL 1 · 2:48</span><div class="mini-lane">Dal cooks 8–10 min</div><div class="mini-lane counter">Chop onion, tomato, garlic</div></a><span class="mini-arrow">→</span><a class="mini-node stove" href="#block-3"><span class="mini-node-tag">PHASE 3 · 3:48</span><span class="mini-node-label">7–11. Oil, Seeds, Onion, Tomato, Masala</span></a><span class="mini-arrow">→</span><a class="mini-node stove" href="#block-4"><span class="mini-node-tag">PHASE 4 · 5:34</span><span class="mini-node-label">12–14. Dal into Tadka + Hot Water</span></a></div></div>
       <div class="flowchart"><div class="phase-banner" id="block-1"><div class="phase-line"></div><div class="phase-pill">Phase 1 · Wash &amp; Boil Dal (Dal Ubaalna) <span class="phase-time">0:44 – 2:16</span></div><div class="phase-line"></div></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="1" id="step-1"><div class="step-node-inner"><div>
 <div class="step-meta"><span class="step-num">STEP 1</span><span class="time-pill">0:44 – 1:04</span><span class="station-pill station-prep">🥣 Saucepan</span></div>
 <h3 class="step-title">Put <span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span> red lentils in the saucepan (Dal daalo)</h3><p class="step-desc"></p>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="1" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_01.gif" data-caption="Put 1 cup red lentils in the saucepan (Dal daalo) (0:44–1:04)">
-<img src="media/step_01.gif" alt="Put 1 cup red lentils in the saucepan (Dal daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 0:44–1:04</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_01.gif" data-caption="Put 1 cup red lentils in the saucepan (Dal daalo) (0:44–1:04)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=44&amp;end=64&amp;rel=0&amp;modestbranding=1" title="Step 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=44" target="_blank" rel="noopener">YouTube @ 0:44 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="2" id="step-2"><div class="step-node-inner"><div>
 <div class="step-meta"><span class="step-num">STEP 2</span><span class="time-pill">1:04 – 1:20</span><span class="station-pill station-prep">🥣 Sink</span></div>
 <h3 class="step-title">Wash in the sink 2–3 times (Dal dho lo)</h3><p class="step-desc">Drain the cloudy water.</p>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="2" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_02.gif" data-caption="Wash in the sink 2–3 times (Dal dho lo) (1:04–1:20)">
-<img src="media/step_02.gif" alt="Wash in the sink 2–3 times (Dal dho lo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:04–1:20</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_02.gif" data-caption="Wash in the sink 2–3 times (Dal dho lo) (1:04–1:20)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=64&amp;end=80&amp;rel=0&amp;modestbranding=1" title="Step 2" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=64" target="_blank" rel="noopener">YouTube @ 1:04 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="3" id="step-3"><div class="step-node-inner"><div>
 <div class="step-meta"><span class="step-num">STEP 3</span><span class="time-pill">1:20 – 1:42</span><span class="station-pill station-prep">🥣 Saucepan</span></div>
 <h3 class="step-title">Add <span data-qty="3" data-sing="cup" data-plur="cups">3 cups</span> water (Paani daalo)</h3><p class="step-desc"></p>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="3" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_03.gif" data-caption="Add 3 cup water (Paani daalo) (1:20–1:42)">
-<img src="media/step_03.gif" alt="Add 3 cup water (Paani daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:20–1:42</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_03.gif" data-caption="Add 3 cup water (Paani daalo) (1:20–1:42)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=80&amp;end=102&amp;rel=0&amp;modestbranding=1" title="Step 3" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=80" target="_blank" rel="noopener">YouTube @ 1:20 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="4" id="step-4"><div class="step-node-inner"><div>
 <div class="step-meta"><span class="step-num">STEP 4</span><span class="time-pill">1:42 – 1:52</span><span class="station-pill station-prep">🥣 Saucepan</span></div>
 <h3 class="step-title">Add <span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span> salt and <span data-qty="0.5" data-sing="tsp" data-plur="tsp">½ tsp</span> turmeric (Namak, haldi)</h3><p class="step-desc"></p>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="4" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_04.gif" data-caption="Add 1 tsp salt and ½ tsp turmeric (Namak, haldi) (1:42–1:52)">
-<img src="media/step_04.gif" alt="Add 1 tsp salt and ½ tsp turmeric (Namak, haldi)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:42–1:52</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_04.gif" data-caption="Add 1 tsp salt and ½ tsp turmeric (Namak, haldi) (1:42–1:52)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=102&amp;end=112&amp;rel=0&amp;modestbranding=1" title="Step 4" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=102" target="_blank" rel="noopener">YouTube @ 1:42 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="5" id="step-5"><div class="step-node-inner"><div>
 <div class="step-meta"><span class="step-num">STEP 5</span><span class="time-pill">1:52 – 2:16</span><span class="station-pill station-stove">🔥 Medium · Lid On</span></div>
 <h3 class="step-title">Boil, stir, then cover and cook 8–10 minutes (Ubaal kar dhak do)</h3><p class="step-desc">Remove the white foam if it rises.</p><div class="step-caption-quote">On-screen: “8–10 minutes to cook”</div>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="5" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_05.gif" data-caption="Boil, stir, then cover and cook 8–10 minutes (Ubaal kar dhak do) (1:52–2:16)">
-<img src="media/step_05.gif" alt="Boil, stir, then cover and cook 8–10 minutes (Ubaal kar dhak do)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:52–2:16</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_05.gif" data-caption="Boil, stir, then cover and cook 8–10 minutes (Ubaal kar dhak do) (1:52–2:16)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=112&amp;end=136&amp;rel=0&amp;modestbranding=1" title="Step 5" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=112" target="_blank" rel="noopener">YouTube @ 1:52 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="parallel-block" id="block-2"><div class="connector" style="height:22px;"><div class="connector-line" style="height:18px;"></div></div>
 <div class="parallel-header-badge">⚡ Happening Together 1 · Dal Cooks While You Chop and Start the Tadka</div>
@@ -1520,9 +1517,7 @@
 <div class="step-meta"><span class="step-num">STEP 6</span><span class="time-pill">2:48 – 3:16</span><span class="station-pill station-stove">🔥 Medium · Lid On</span></div>
 <h3 class="step-title">Dal cooks till soft; stir and mash once (Dal galne do)</h3><p class="step-desc">Should look smooth and yellow.</p>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="6" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_06.gif" data-caption="Dal cooks till soft; stir and mash once (Dal galne do) (2:48–3:16)">
-<img src="media/step_06.gif" alt="Dal cooks till soft; stir and mash once (Dal galne do)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:48–3:16</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_06.gif" data-caption="Dal cooks till soft; stir and mash once (Dal galne do) (2:48–3:16)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=168&amp;end=196&amp;rel=0&amp;modestbranding=1" title="Step 6" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=168" target="_blank" rel="noopener">YouTube @ 2:48 ↗</a></div></div></div></div></article></div>
 <div class="lane lane-counter"><div class="lane-title"><span>🔪 Lane B · Counter (In Parallel)</span><span class="lane-sync">Concurrent</span></div><article class="step-node"><div class="step-node-inner"><div><div class="step-meta"><span class="step-num" style="background:var(--parallel);">PARALLEL B1</span><span class="station-pill station-counter">⏱️ While dal boils</span></div>
@@ -1531,69 +1526,53 @@
 <div class="step-meta"><span class="step-num">STEP 7</span><span class="time-pill">3:48 – 4:14</span><span class="station-pill station-stove">🔥 Medium Flame</span></div>
 <h3 class="step-title">Heat <span data-qty="2" data-sing="tbsp" data-plur="tbsp">2 tbsp</span> oil with the chilli (Tel garam karo, mirch)</h3><p class="step-desc"></p>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="7" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_07.gif" data-caption="Heat 2 tbsp oil with the chilli (Tel garam karo, mirch) (3:48–4:14)">
-<img src="media/step_07.gif" alt="Heat 2 tbsp oil with the chilli (Tel garam karo, mirch)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 3:48–4:14</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_07.gif" data-caption="Heat 2 tbsp oil with the chilli (Tel garam karo, mirch) (3:48–4:14)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=228&amp;end=254&amp;rel=0&amp;modestbranding=1" title="Step 7" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=228" target="_blank" rel="noopener">YouTube @ 3:48 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="8" id="step-8"><div class="step-node-inner"><div>
 <div class="step-meta"><span class="step-num">STEP 8</span><span class="time-pill">4:14 – 4:24</span><span class="station-pill station-stove">🔥 Medium Flame</span></div>
 <h3 class="step-title">Add cumin and mustard seeds (Jeera-rai daalo)</h3><p class="step-desc">Let them crackle.</p>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="8" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_08.gif" data-caption="Add cumin and mustard seeds (Jeera-rai daalo) (4:14–4:24)">
-<img src="media/step_08.gif" alt="Add cumin and mustard seeds (Jeera-rai daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 4:14–4:24</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_08.gif" data-caption="Add cumin and mustard seeds (Jeera-rai daalo) (4:14–4:24)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=254&amp;end=264&amp;rel=0&amp;modestbranding=1" title="Step 8" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=254" target="_blank" rel="noopener">YouTube @ 4:14 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="9" id="step-9"><div class="step-node-inner"><div>
 <div class="step-meta"><span class="step-num">STEP 9</span><span class="time-pill">4:24 – 5:02</span><span class="station-pill station-stove">🔥 Medium Flame</span></div>
 <h3 class="step-title">Add onions and garlic, fry till golden (Pyaaz-lehsun bhuno)</h3><p class="step-desc">About 4–5 minutes.</p>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="9" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_09.gif" data-caption="Add onions and garlic, fry till golden (Pyaaz-lehsun bhuno) (4:24–5:02)">
-<img src="media/step_09.gif" alt="Add onions and garlic, fry till golden (Pyaaz-lehsun bhuno)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 4:24–5:02</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_09.gif" data-caption="Add onions and garlic, fry till golden (Pyaaz-lehsun bhuno) (4:24–5:02)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=264&amp;end=302&amp;rel=0&amp;modestbranding=1" title="Step 9" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=264" target="_blank" rel="noopener">YouTube @ 4:24 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="10" id="step-10"><div class="step-node-inner"><div>
 <div class="step-meta"><span class="step-num">STEP 10</span><span class="time-pill">5:02 – 5:14</span><span class="station-pill station-stove">🔥 Medium Flame</span></div>
 <h3 class="step-title">Add tomato and cook till soft (Tamatar daalo)</h3><p class="step-desc"></p>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="10" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_10.gif" data-caption="Add tomato and cook till soft (Tamatar daalo) (5:02–5:14)">
-<img src="media/step_10.gif" alt="Add tomato and cook till soft (Tamatar daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 5:02–5:14</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_10.gif" data-caption="Add tomato and cook till soft (Tamatar daalo) (5:02–5:14)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=302&amp;end=314&amp;rel=0&amp;modestbranding=1" title="Step 10" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=302" target="_blank" rel="noopener">YouTube @ 5:02 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="11" id="step-11"><div class="step-node-inner"><div>
 <div class="step-meta"><span class="step-num">STEP 11</span><span class="time-pill">5:14 – 5:30</span><span class="station-pill station-stove">🔥 Low Flame</span></div>
 <h3 class="step-title">Add coriander and <span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span> red chilli powder (Dhaniya, laal mirch)</h3><p class="step-desc">Stir 30 seconds.</p>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="11" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_11.gif" data-caption="Add coriander and 1 tsp red chilli powder (Dhaniya, laal mirch) (5:14–5:30)">
-<img src="media/step_11.gif" alt="Add coriander and 1 tsp red chilli powder (Dhaniya, laal mirch)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 5:14–5:30</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_11.gif" data-caption="Add coriander and 1 tsp red chilli powder (Dhaniya, laal mirch) (5:14–5:30)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=314&amp;end=330&amp;rel=0&amp;modestbranding=1" title="Step 11" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=314" target="_blank" rel="noopener">YouTube @ 5:14 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="phase-banner" id="block-4"><div class="phase-line"></div><div class="phase-pill">Phase 4 · Mix &amp; Serve (Milao aur Paroso) <span class="phase-time">5:34 – 6:40</span></div><div class="phase-line"></div></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="12" id="step-12"><div class="step-node-inner"><div>
 <div class="step-meta"><span class="step-num">STEP 12</span><span class="time-pill">5:34 – 5:50</span><span class="station-pill station-stove">🔥 Medium Flame</span></div>
 <h3 class="step-title">Pour the cooked dal into the tadka pan (Dal tadke mein daalo)</h3><p class="step-desc"></p>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="12" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_12.gif" data-caption="Pour the cooked dal into the tadka pan (Dal tadke mein daalo) (5:34–5:50)">
-<img src="media/step_12.gif" alt="Pour the cooked dal into the tadka pan (Dal tadke mein daalo)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 5:34–5:50</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_12.gif" data-caption="Pour the cooked dal into the tadka pan (Dal tadke mein daalo) (5:34–5:50)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=334&amp;end=350&amp;rel=0&amp;modestbranding=1" title="Step 12" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=334" target="_blank" rel="noopener">YouTube @ 5:34 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="13" id="step-13"><div class="step-node-inner"><div>
 <div class="step-meta"><span class="step-num">STEP 13</span><span class="time-pill">5:50 – 6:12</span><span class="station-pill station-stove">🔥 Medium Flame</span></div>
 <h3 class="step-title">Add about <span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span> boiling water, mix and simmer 2 min (Garam paani, milao)</h3><p class="step-desc">Adjust thickness to your liking.</p><div class="step-caption-quote">On-screen: “Boiling water”</div>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="13" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_13.gif" data-caption="Add about 1 cup boiling water, mix and simmer 2 min (Garam paani, milao) (5:50–6:12)">
-<img src="media/step_13.gif" alt="Add about 1 cup boiling water, mix and simmer 2 min (Garam paani, milao)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 5:50–6:12</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_13.gif" data-caption="Add about 1 cup boiling water, mix and simmer 2 min (Garam paani, milao) (5:50–6:12)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=350&amp;end=372&amp;rel=0&amp;modestbranding=1" title="Step 13" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=350" target="_blank" rel="noopener">YouTube @ 5:50 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="14" id="step-14"><div class="step-node-inner"><div>
 <div class="step-meta"><span class="step-num">STEP 14</span><span class="time-pill">6:16 – 6:40</span><span class="station-pill station-prep">🥣 Serving</span></div>
 <h3 class="step-title">Serve in a bowl with coriander on top (Dhaniya daal kar paroso)</h3><p class="step-desc">With rice or roti.</p>
 <div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="14" /> Mark step done</label></div></div>
-<div class="step-media-row"><div class="gif-box"><div class="gif-frame-wrap" data-zoom="media/step_14.gif" data-caption="Serve in a bowl with coriander on top (Dhaniya daal kar paroso) (6:16–6:40)">
-<img src="media/step_14.gif" alt="Serve in a bowl with coriander on top (Dhaniya daal kar paroso)" loading="lazy" /><span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 6:16–6:40</span></div>
-<div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_14.gif" data-caption="Serve in a bowl with coriander on top (Dhaniya daal kar paroso) (6:16–6:40)">🔍 Zoom clip</button></div></div>
+<div class="step-media-row">
 <div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/YzzedKg6Gr4?start=376&amp;end=400&amp;rel=0&amp;modestbranding=1" title="Step 14" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
 <div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/YzzedKg6Gr4?t=376" target="_blank" rel="noopener">YouTube @ 6:16 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div></div>
     </section>
-    <footer class="footer">Built from frame-by-frame analysis of <a href="https://www.youtube.com/watch?v=YzzedKg6Gr4" target="_blank" rel="noopener">The easiest and quickest dal to make at home - healthy dinner in 15 minutes! — Food with Chetna</a>. Checkboxes save automatically in your browser.</footer>
+    <footer class="footer">Steps and times follow the video <a href="https://www.youtube.com/watch?v=YzzedKg6Gr4" target="_blank" rel="noopener">The easiest and quickest dal to make at home - healthy dinner in 15 minutes! — Food with Chetna</a>. Checkboxes save automatically in your browser.</footer>
   </main>
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Zoomed image preview"><div class="lightbox-card"><img id="lightbox-img" src="" alt="" /><div class="lightbox-cap" id="lightbox-cap"></div></div></div>
   <script>
