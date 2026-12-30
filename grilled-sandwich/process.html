@@ -1744,5 +1744,44 @@
     })();
 
   </script>
+<!-- loop -->
+<style>
+.loop-btn[aria-pressed="true"], .loop-btn[aria-pressed="true"]:hover { background:var(--saffron-dark, #92400e); border-color:var(--saffron-dark, #92400e); color:#fff; }
+.video-bar { flex-wrap:wrap; gap:6px; } .video-bar .yt-ext { margin-left:auto; }
+</style>
+<script id="loop-clips">
+/* Loop button: repeats one step's clip until it is switched off */
+(function () {
+  let on = null;
+  const say = (f, m) => f.contentWindow && f.contentWindow.postMessage(JSON.stringify(m), 'https://www.youtube.com');
+  const cmd = (f, func, args) => say(f, { event: 'command', func: func, args: args || [] });
+  const paint = (c, v) => { c.btn.setAttribute('aria-pressed', v); c.btn.textContent = v ? '🔁 Loop on' : '🔁 Loop'; };
+  const stop = pause => { if (!on) return; if (pause) cmd(on.frame, 'pauseVideo'); clearInterval(on.hi); paint(on, false); on = null; };
+  const hello = c => { clearInterval(c.hi); let n = 0; c.heard = false; c.hi = setInterval(() => { if (c.heard || ++n > 40) return clearInterval(c.hi); say(c.frame, { event: 'listening', id: c.id, channel: 'widget' }); }, 250); };
+  document.querySelectorAll('.replay-btn').forEach((rep, i) => {
+    const frame = rep.closest('.video-box') && rep.closest('.video-box').querySelector('iframe'); if (!frame) return;
+    const p = new URL(frame.getAttribute('src')).searchParams, c = { id: 'loop' + i, frame: frame, start: +p.get('start') || 0, end: +p.get('end') || 0, last: 0 };
+    c.btn = document.createElement('button'); c.btn.type = 'button'; c.btn.className = 'replay-btn loop-btn'; c.btn.title = 'Repeat this part of the video'; paint(c, false);
+    rep.after(c.btn);
+    frame.addEventListener('load', () => { if (on === c) hello(c); });
+    c.btn.addEventListener('click', () => {
+      if (on === c) return stop(true);
+      stop(true); on = c; paint(c, true);
+      const u = new URL(frame.getAttribute('src'));
+      u.searchParams.set('enablejsapi', '1'); u.searchParams.set('origin', location.origin); u.searchParams.set('autoplay', '1'); u.searchParams.set('_r', Date.now());
+      frame.setAttribute('src', u.toString());
+    });
+  });
+  window.addEventListener('message', e => {
+    if (!on || e.origin !== 'https://www.youtube.com' || e.source !== on.frame.contentWindow) return;
+    let d; try { d = JSON.parse(e.data); } catch (_) { return; }
+    on.heard = true; const s = d.info; if (!s || typeof s !== 'object') return;
+    const past = on.end && s.currentTime >= on.end - 0.15;
+    if ((past || s.playerState === 0) && Date.now() - on.last > 1200) { on.last = Date.now(); cmd(on.frame, 'seekTo', [on.start, true]); cmd(on.frame, 'playVideo'); }
+  });
+  const hide = document.getElementById('toggle-videos-btn'); if (hide) hide.addEventListener('click', () => { if (document.body.classList.contains('compact-videos')) stop(true); });
+})();
+</script>
+<!-- /loop -->
 </body>
 </html>
